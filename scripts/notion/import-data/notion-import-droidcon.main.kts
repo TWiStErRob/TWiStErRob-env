@@ -202,7 +202,7 @@ val Group.Session.duration: Duration?
 val Group.Session.format: String
 	get() {
 		val sessionFormat = categories.singleOrNull { it.name == "Session format" }
-			?: error("Cannot find Session format in ${categories}")
+			?: return "Break"
 		val format = sessionFormat.categoryItems.singleOrNull()
 			?: error("Not a single item found in ${sessionFormat.categoryItems}")
 		return format.name
@@ -328,6 +328,47 @@ fun String.asRichText(): List<PageProperty.RichText> =
 
 val Page.title: String?
 	get() {
+		/**
+		 * "Name": {
+		 * 					"id": "title",
+		 * 					"type": "title",
+		 * 					"title": [
+		 * 						{
+		 * 							"type": "text",
+		 * 							"text": {
+		 * 								"content": "Kotlin April�s Fools: ",
+		 * 								"link": null
+		 * 							},
+		 * 							"annotations": {
+		 * 								"bold": false,
+		 * 								"italic": false,
+		 * 								"strikethrough": false,
+		 * 								"underline": false,
+		 * 								"code": false,
+		 * 								"color": "default"
+		 * 							},
+		 * 							"plain_text": "Kotlin April�s Fools: ",
+		 * 							"href": null
+		 * 						}, {
+		 * 							"type": "text",
+		 * 							"text": {
+		 * 								"content": "The Dot Operator",
+		 * 								"link": null
+		 * 							},
+		 * 							"annotations": {
+		 * 								"bold": true,
+		 * 								"italic": false,
+		 * 								"strikethrough": false,
+		 * 								"underline": false,
+		 * 								"code": false,
+		 * 								"color": "default"
+		 * 							},
+		 * 							"plain_text": "The Dot Operator",
+		 * 							"href": null
+		 * 						}
+		 * 					]
+		 * 				}
+		 */
 		val prop = this.properties.values.singleOrNull { it.id == "title" && it.type == PropertyType.Title }
 			?: error("Missing property of type 'title', available properties: ${this.properties.keys}")
 		val title = prop.title ?: error("Missing title structure")
@@ -421,6 +462,7 @@ fun remapFormat(format: String): String =
 		"Roundtable Discussion" -> "Panel"
 		"Keynote" -> "Keynote"
 		"panel" -> "Panel"
+		"Break" -> "Break"
 		else -> error("Unknown format: ${format}")
 	}
 

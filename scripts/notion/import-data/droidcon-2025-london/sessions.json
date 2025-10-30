@@ -13,8 +13,47 @@
         "isServiceSession": true,
         "isPlenumSession": true,
         "speakers": [],
-        "categories": [],
-        "roomId": 64056,
+	      "categories": [
+		      {
+			      "id": 99110,
+			      "name": "Track",
+			      "categoryItems": [
+				      {
+					      "id": 357830,
+					      "name": "droidcon"
+				      }
+			      ],
+			      "sort": 3
+		      },
+		      {
+			      "id": 99111,
+			      "name": "Level",
+			      "categoryItems": [
+				      {
+					      "id": 357833,
+					      "name": "Introductory and overview"
+				      }
+			      ],
+			      "sort": 1
+		      },
+		      {
+			      "id": 99112,
+			      "name": "Session format",
+			      "categoryItems": [
+				      {
+					      "id": 357840,
+					      "name": "Keynote"
+				      }
+			      ],
+			      "sort": 2
+		      },
+		      {
+			      "id": 99113,
+			      "name": "Tags",
+			      "categoryItems": [],
+			      "sort": 5
+		      }
+	      ],        "roomId": 64056,
         "room": "Dalvik Domain",
         "liveUrl": null,
         "recordingUrl": null,
@@ -973,7 +1012,7 @@
         "questionAnswers": [],
         "id": "960896",
         "title": "Android Screenshot Testing on Autopilot",
-        "description": "Screenshot testing is an essential but often tedious process in Android development. Traditional\r\napproaches require developers to manually write and maintain screenshot tests, increasing development\r\ntime and maintenance overhead.\r\n\r\nIn this talk, I will demonstrate how to automate screenshot testing using Jetpack Compose previews by\r\nleveraging Kotlin Symbol Processing (KSP), Paparazzi, and a custom Gradle plugin. This approach allows\r\ndevelopers to generate screenshot tests dynamically at compile time without modifying their existing\r\ncode. Additionally, I will explain how the Gradle plugin ensures the correct configuration before KSP\r\nexecution, enabling a seamless integration into any project.\r\n\r\nOne of the key challenges I tackled was managing source sets—since @Preview functions reside in the\r\nmain source set, the generated tests must also be part of it. I will explain how I solved this by defining a\r\nnew test source set within the main source set, allowing the generated tests to execute properly.\r\n\r\nFurthermore, I will discuss how this method can be extended beyond @Preview annotations using\r\ncustom annotations and how unit testing KSP can help reduce maintenance overhead, given that the\r\ngenerated code structure remains stable.\r\n\r\nThis session is ideal for Android developers looking to streamline their UI testing process, reduce\r\nmaintenance effort, and ensure consistent screenshot outputs with Compose previews.\r\n\r\nKey Takeaways:\r\n1. Automate screenshot tests using Jetpack Compose previews without modifying existing code.\r\n2. Leverage KSP and a Gradle plugin to dynamically generate and execute tests at compile time.\r\n3. Manage source set challenges by defining a test source set within the main source set.\r\n4. Discuss how unit testing KSP can minimize maintenance costs due to its stable generated code\r\nstructure.\r\n5. Extend the approach beyond @Preview with custom annotations.\r\n\r\nKeywords:\r\nJetpack Compose, Kotlin Symbol Processing (KSP), Screenshot Testing, Paparazzi, UI Testing, Gradle Plugin,\r\nAutomation, Preview Annotation",
+        "description": "Screenshot testing is an essential but often tedious process in Android development. Traditional\r\napproaches require developers to manually write and maintain screenshot tests, increasing development\r\ntime and maintenance overhead.\r\n\r\nIn this talk, I will demonstrate how to automate screenshot testing using Jetpack Compose previews by\r\nleveraging Kotlin Symbol Processing (KSP), Paparazzi, and a custom Gradle plugin. This approach allows\r\ndevelopers to generate screenshot tests dynamically at compile time without modifying their existing\r\ncode. Additionally, I will explain how the Gradle plugin ensures the correct configuration before KSP\r\nexecution, enabling a seamless integration into any project.",
         "startsAt": "2025-10-30T10:30:00",
         "endsAt": "2025-10-30T11:10:00",
         "isServiceSession": false,
@@ -3526,7 +3565,7 @@
         "questionAnswers": [],
         "id": "1001574",
         "title": "Systems Design interviews for people who hate Systems Design interviews",
-        "description": "For anyone who moved from being an Individual Contributor (IC) into Engineering Management, systems design interviews are a staple, effectively replacing the live-coding interview. However, there are an increasing number of interview processes where ICs find themselves faced with a full-stack systems design interview. If you’ve been a mobile developer all your career, being suddenly asked to outline the intricacies of individual microservices or to explain why you’d use a certain database paradigm over another can be an entirely new world.\r\n\r\nThis is not a talk for people who hate systems design, but who find the vast potential scope and deeply varying expectations in systems design interviews difficult to overcome. If you thought coding challenges were subjective, wait until you’re doodling diagrams and outlining schemas on an online whiteboard. You can be rejected by one company for going into too much detail, and by another for being too high-level. One interviewer might be impressed with your attempt to delve into an area you don’t understand, whereas the next considers it a cardinal sin and expects you to simply say you don’t know.\r\n\r\nWhat you’ll (hopefully) take away from this talk:\r\n\r\n- How to prepare and which resources are especially useful for doing so. How to decide what to focus on in your preparation based on the role, the company and its product.\r\n- What to ask prior to the interview in terms of gleaning the expectations of your interviewer, and how to do it without worrying you sound like you’re asking for the answers.\r\n- How to ask the right questions and say the right things during the interview to ensure you’re not drifting astray from the interviewer’s expectations.\r\n- A short look into the minimum set of principals you should know that are common to most systems design interviews*.\r\n- Some concrete examples of traps Chris fell into, what he learned from them, and how you can avoid them.\r\n\r\n*NB. Please be aware that this won’t be a deep-dive into the intricacies of systems design itself - there simply wouldn’t be time for that - but we will go through some of the very common basic concepts that come up regularly. There are plenty of excellent resources out there that will help you deep-dive into those concepts, and they’ll be highlighted in the talk.",
+        "description": "For anyone who moved from being an Individual Contributor (IC) into Engineering Management, systems design interviews are a staple, effectively replacing the live-coding interview. However, there are an increasing number of interview processes where ICs find themselves faced with a full-stack systems design interview. If you’ve been a mobile developer all your career, being suddenly asked to outline the intricacies of individual microservices or to explain why you’d use a certain database paradigm over another can be an entirely new world.",
         "startsAt": "2025-10-30T14:35:00",
         "endsAt": "2025-10-30T15:15:00",
         "isServiceSession": false,
@@ -8379,7 +8418,7 @@
         "questionAnswers": [],
         "id": "1000971",
         "title": "Exploring App Functions",
-        "description": "Android 16 introduces App Functions, a novel and mysterious new feature that's largely flown under the radar. This roundtable invites a collaborative exploration of its underpinnings, including the core framework changes, the new AndroidX library support, and practical application development. Using investigative tools and shared knowledge, we will attempt to demystify this feature and propose real-world use cases.\r\n\r\nFive Kick-Off Questions\r\n\r\nFramework Impact & Architectural Shift: Based on initial public documentation or investigative diving, how fundamentally does the App Functions feature alter the existing Android inter-process communication (IPC) model (e.g., Intents, Services, Content Providers)? Are they a replacement or an extension?\r\n\r\nAndroidX Integration & Developer Experience: What new classes, annotations, or dependencies are exposed in the latest AndroidX libraries to support App Functions? From a development perspective, how much boilerplate code is abstracted away, and what is the learning curve for an experienced developer to adopt this new mechanism?\r\n\r\nSecurity and Permissions Model: Given that App Functions likely enable new forms of app interaction, what are the new security implications? Does Android 16 introduce specific permissions or a revised consent flow to govern how one app can expose or consume an App Function from another?\r\n\r\nPractical Use Case Brainstorm: Setting aside the \"how-to,\" what are the most compelling, real-world problems that App Functions are uniquely suited to solve? (e.g., Cross-app workflow automation, granular feature exposure without full API integration, etc.) Can we collaboratively propose a small sample application that clearly demonstrates where it would be used in place of older IPC methods?\r\n\r\nInvestigative Tooling & Discovery: For those who have already looked, what specific lesser-known tools (e.g., $adb shell commands, decompilers, platform code analysis) have proven most effective in divining the hidden mechanics of App Functions? What have you discovered so far that the documentation has not yet covered?",
+        "description": "Android 16 introduces App Functions, a novel and mysterious new feature that's largely flown under the radar. This roundtable invites a collaborative exploration of its underpinnings, including the core framework changes, the new AndroidX library support, and practical application development. Using investigative tools and shared knowledge, we will attempt to demystify this feature and propose real-world use cases.\r\n",
         "startsAt": "2025-10-31T15:50:00",
         "endsAt": "2025-10-31T16:30:00",
         "isServiceSession": false,
