@@ -39,14 +39,21 @@ import java.time.format.DateTimeFormatter
 main(*args)
 
 object Constants {
-	const val COLLECTION_PAGE = "d5a731c8da794c778ffa18814b6b857b"
+	// One of Study > Collections (https://www.notion.so/twisterrob/ab1141ded8dc4b00be7967f5336abec2)
+	const val COLLECTION_PAGE = "2943b94ced1a80adad4ad68b20ae7c6b"
 	const val EVENT_TIME_ZONE = "Europe/London"
+
+	// Study > Contents / Reading List / Bookmarks
 	const val TARGET_DATABASE = "d6d80a4765fe470dbae06fd5cd3d3f41"
+
+	// Study > Authors
 	const val AUTHORS_DATABASE = "aecb82387adf4d7fa6816b791b0a579c"
+
+	// Study > Topics
 	const val TOPICS_DATABASE = "a05a1b8d8eed43a1bc2e684b9fae50e0"
-	const val BIO_HEADING = "Bio at DroidCon 2024"
-	val SESSIONS_FILE = File("droidcon-2024-london/sessions.json")
-	val SPEAKERS_FILE = File("droidcon-2024-london/speakers.json")
+	const val BIO_HEADING = "Bio at DroidCon 2025"
+	val SESSIONS_FILE = File("droidcon-2025-london/sessions.json")
+	val SPEAKERS_FILE = File("droidcon-2025-london/speakers.json")
 }
 
 @Suppress("LongMethod")
