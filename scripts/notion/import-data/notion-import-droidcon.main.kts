@@ -97,7 +97,7 @@ fun main(vararg args: String) {
 				Constants.TARGET_DATABASE,
 				filter = PropertyFilter("Event", relation = RelationFilter(contains = collectionPage.id)),
 			)
-			.associateBy { it.title!! }
+			.associateBy { it.title ?: error("Missing title for ${it.id}") }
 		val typeOptions = client
 			.retrieveDatabase(Constants.TARGET_DATABASE)
 			.properties["Type"]!!.select!!.options!!
@@ -105,8 +105,28 @@ fun main(vararg args: String) {
 			println("Found existing session: ${title} (${page.id})")
 		}
 		sessions.filter { it.title !in existingSessions }.forEach { session ->
-			client.createPageFor(session, collectionPage, speakerPages, topicPages, typeOptions)
+			client.tryCreatePageFor(session, collectionPage, speakerPages, topicPages, typeOptions)
 		}
+	}
+}
+
+fun NotionClient.tryCreatePageFor(
+	session: Group.Session,
+	collectionPage: Page,
+	speakerPages: Map<String, Page>,
+	topicPages: Map<String, Page>,
+	typeOptions: List<DatabaseProperty.Select.Option>
+) {
+	try {
+		createPageFor(session, collectionPage, speakerPages, topicPages, typeOptions)
+	} catch(ex: Throwable) {
+		throw IllegalStateException(
+			"Cannot create page for $session in ${collectionPage}" +
+					"\n${speakerPages.entries.joinToString { (k, v) -> "${k}=Page(${v.id})" }}" +
+					"\n${topicPages.entries.joinToString { (k, v) -> "${k}=Page(${v.id})" }}}" +
+					"\n${typeOptions}",
+			ex,
+		)
 	}
 }
 
@@ -140,7 +160,8 @@ fun NotionClient.createPageFor(
 				PageProperty.PageReference(topicPages.getValue(remapTopic(it.name)).id)
 			}),
 			"Type" to PageProperty(select = remapFormat(session.format).let { format ->
-				typeOptions.single { it.name == format }
+				typeOptions.singleOrNull { it.name == format }
+					?: error("Cannot find ${session.format} -> ${format}")
 			}),
 			"Abstract" to session.description?.let { description ->
 				PageProperty(richText = description.asRichText())
@@ -179,7 +200,13 @@ val Group.Session.duration: Duration?
 	get() = if (startsAt != null && endsAt != null) Duration.between(startsAt, endsAt) else null
 
 val Group.Session.format: String
-	get() = categories.single { it.name == "Session format" }.categoryItems.single().name
+	get() {
+		val sessionFormat = categories.singleOrNull { it.name == "Session format" }
+			?: error("Cannot find Session format in ${categories}")
+		val format = sessionFormat.categoryItems.singleOrNull()
+			?: error("Not a single item found in ${sessionFormat.categoryItems}")
+		return format.name
+	}
 
 data class Speaker(
 	val fullName: String,
