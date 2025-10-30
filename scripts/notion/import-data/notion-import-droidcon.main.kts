@@ -359,11 +359,29 @@ fun remap(sessions: List<Group.Session>): List<Group.Session> =
 
 fun remapTopic(name: String): String =
 	when (name) {
+		// 2024
 		"Coroutines" -> "Kotlin Coroutines"
 		"UI/UX" -> "UX Design"
 		"Modern Android Development" -> "Modern Android Development (MAD)"
 		"Foldables" -> "Form Factors - Foldables"
 		"Design" -> "UI Design"
+		// 2025
+		"Compose Multiplatform" -> "Jetpack Compose"
+		"KMP (Kotlin Multiplatform)" -> "Kotlin Multiplatform"
+		"Compose for Desktop/Web" -> "Jetpack Compose"
+		"Developer Productivity" -> "Productivity Engineering"
+		"AR/VR" -> "AR/VR/XR"
+		"XR" -> "AR/VR/XR"
+		"Career Growth & Mentorship" -> "Senior+"
+		"Motion & Animations" -> "Animation"
+		"On-device ML" -> "AI/ML"
+		"GenAI Integration" -> "AI/ML"
+		"App Performance Optimization" -> "Observability"
+		"Crash Reporting & Monitoring" -> "Observability"
+		"Dependency Injection (Dagger/Hilt/Koin)" -> "Dagger"
+		"Keynote" -> "Unknown"
+		"State Management" -> "MVVM"
+		"Dynamic Theming" -> "Design System"
 		else -> name
 	}
 
