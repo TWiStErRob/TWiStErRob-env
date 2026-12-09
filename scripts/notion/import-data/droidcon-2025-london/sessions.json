@@ -13,47 +13,8 @@
         "isServiceSession": true,
         "isPlenumSession": true,
         "speakers": [],
-	      "categories": [
-		      {
-			      "id": 99110,
-			      "name": "Track",
-			      "categoryItems": [
-				      {
-					      "id": 357830,
-					      "name": "droidcon"
-				      }
-			      ],
-			      "sort": 3
-		      },
-		      {
-			      "id": 99111,
-			      "name": "Level",
-			      "categoryItems": [
-				      {
-					      "id": 357833,
-					      "name": "Introductory and overview"
-				      }
-			      ],
-			      "sort": 1
-		      },
-		      {
-			      "id": 99112,
-			      "name": "Session format",
-			      "categoryItems": [
-				      {
-					      "id": 357840,
-					      "name": "Keynote"
-				      }
-			      ],
-			      "sort": 2
-		      },
-		      {
-			      "id": 99113,
-			      "name": "Tags",
-			      "categoryItems": [],
-			      "sort": 5
-		      }
-	      ],        "roomId": 64056,
+        "categories": [],
+        "roomId": 64056,
         "room": "Dalvik Domain",
         "liveUrl": null,
         "recordingUrl": null,

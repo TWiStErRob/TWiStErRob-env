@@ -179,6 +179,7 @@ data class Group(
 		val room: String,
 		val startsAt: LocalDateTime?,
 		val endsAt: LocalDateTime?,
+		val isServiceSession: Boolean,
 		val speakers: List<Speaker>,
 		val categories: List<Category>,
 	) {
@@ -201,8 +202,11 @@ val Group.Session.duration: Duration?
 
 val Group.Session.format: String
 	get() {
+		if (isServiceSession) {
+			return "Break"
+		}
 		val sessionFormat = categories.singleOrNull { it.name == "Session format" }
-			?: return "Break"
+			?: error("Cannot find Session format in ${categories}")
 		val format = sessionFormat.categoryItems.singleOrNull()
 			?: error("Not a single item found in ${sessionFormat.categoryItems}")
 		return format.name
