@@ -24,6 +24,7 @@
 	editor = 'P:\\tools\\misc\\notepad++\\notepad++.exe' -multiInst -notabbar -nosession -noPlugin
 	autocrlf = false
 	safecrlf = warn
+	longpaths = true
 	#eol = lf
 [i18n]
 	commitencoding = utf-8
