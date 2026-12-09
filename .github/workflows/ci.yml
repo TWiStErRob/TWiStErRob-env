@@ -7,14 +7,15 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # compile-kotlin-script.main.kts: workaround for https://youtrack.jetbrains.com/issue/KT-87047 in Kotlin 2.4.x
-  # --add-opens: allow the verifier to extend Kotlin's scripting classloader.
+  # -cp: load the main.kts script definition bundled with the runner's Kotlin distribution.
+  # -Xallow-any-scripts-in-source-roots: https://youtrack.jetbrains.com/issue/KT-62575
+  # -Werror: be strict.
   # -progressive: use latest features.
-  # -Werror: be strict; not explicitly present, but implied by how the compiler script treats warnings.
   KOTLINC: >
-    kotlin
-    -J--add-opens=java.base/java.net=ALL-UNNAMED
-    ${{ github.workspace }}/scripts/special/compile-kotlin-script/compile-kotlin-script.main.kts
+    kotlinc
+    -cp /usr/share/kotlinc/lib/kotlin-main-kts.jar
+    -Xallow-any-scripts-in-source-roots
+    -Werror
     -progressive
 
 jobs:
