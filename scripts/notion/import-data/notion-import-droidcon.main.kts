@@ -342,47 +342,6 @@ fun String.asRichText(): List<PageProperty.RichText> = buildList {
 
 val Page.title: String?
 	get() {
-		/**
-		 * "Name": {
-		 * 					"id": "title",
-		 * 					"type": "title",
-		 * 					"title": [
-		 * 						{
-		 * 							"type": "text",
-		 * 							"text": {
-		 * 								"content": "Kotlin April�s Fools: ",
-		 * 								"link": null
-		 * 							},
-		 * 							"annotations": {
-		 * 								"bold": false,
-		 * 								"italic": false,
-		 * 								"strikethrough": false,
-		 * 								"underline": false,
-		 * 								"code": false,
-		 * 								"color": "default"
-		 * 							},
-		 * 							"plain_text": "Kotlin April�s Fools: ",
-		 * 							"href": null
-		 * 						}, {
-		 * 							"type": "text",
-		 * 							"text": {
-		 * 								"content": "The Dot Operator",
-		 * 								"link": null
-		 * 							},
-		 * 							"annotations": {
-		 * 								"bold": true,
-		 * 								"italic": false,
-		 * 								"strikethrough": false,
-		 * 								"underline": false,
-		 * 								"code": false,
-		 * 								"color": "default"
-		 * 							},
-		 * 							"plain_text": "The Dot Operator",
-		 * 							"href": null
-		 * 						}
-		 * 					]
-		 * 				}
-		 */
 		val prop = this.properties.values.singleOrNull { it.id == "title" && it.type == PropertyType.Title }
 			?: error("Missing property of type 'title', available properties: ${this.properties.keys}")
 		val title = prop.title ?: error("Missing title structure")
