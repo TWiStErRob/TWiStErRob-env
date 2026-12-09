@@ -1,0 +1,3073 @@
+[
+  {
+    "id": "e42b44a3-8cde-4a6e-abc3-4de4c8ce6330",
+    "firstName": "Ben",
+    "lastName": "Kadel",
+    "fullName": "Ben Kadel",
+    "bio": "Developer, Presenter/Teacher, Open source advocate, Ultimate frisbee player & Board game hoarder.\r\nI love the fact that I get to code for a living, but I am also incredibly passionate about sharing, collaborating and helping others on their dev journey!\r\nI also have a growing YouTube channel (youtube.com/benkadel), where I try to make entertaining & educational content about programming, the tech industry and specific tutorials to breakdown complex topics.\r\nI adore presenting, story-telling and just generally engaging with an audience. If I am able to make life, even just a little brighter for someone then I have succeeded!",
+    "tagLine": "Android / Mobile Platform Engineer",
+    "profilePicture": "https://sessionize.com/image/54f5-400o400o1-31mVG35BLhHT49izHuyZnY.jpg",
+    "sessions": [
+      {
+        "id": 928486,
+        "name": "Escape from Planet Regex - Kotlin to the Rescue"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/Ben_Kadel",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://uk.linkedin.com/in/benkadel",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "f7eb3f7d-38cd-40f3-87ed-d8ffca4885df",
+    "firstName": "Don",
+    "lastName": "Turner",
+    "fullName": "Don Turner",
+    "bio": "Don is an engineer on the Android Developer Relations team at Google. He's been helping developers build Android apps for over a decade and is passionate about architecture. He's the tech lead on Google's most popular sample app, Now in Android. \r\n\r\nWhen he's not invalidating caches and restarting, Don enjoys mountain biking and building things out of wood.\r\n",
+    "tagLine": "Android Developer Relations Engineer, Google",
+    "profilePicture": "https://sessionize.com/image/5a9b-400o400o1-7d-38cd-40f3-87ed-d8ffca4885df.b812d759-ae24-423b-a305-0553f731bc61.jpeg",
+    "sessions": [
+      {
+        "id": 953714,
+        "name": "Navigating the future with Jetpack Navigation 3"
+      },
+      {
+        "id": 1064840,
+        "name": "#TheAndroidShow - Panel Discussion"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/donnyturns/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "f7ad854d-1167-4fab-be0a-2721cf6ae5f2",
+    "firstName": "Ed",
+    "lastName": "Holloway-George",
+    "fullName": "Ed Holloway-George",
+    "bio": "Ed Holloway-George is an Android Developer and Google Developer Expert originally from Oxford, UK but now currently residing in Nottingham, UK.\r\n\r\nAn Android developer for over 10 years; Ed now works for Kraken as a Lead Developer having previously worked on well-known applications such as ASOS, National Trust, My Oxfam, Snoop, Carling Tap and many more.\r\n\r\nIn his spare time, Ed can be found playing trading card games and posting pictures of his dog.",
+    "tagLine": "Lead Android Developer @ Kraken | Android GDE",
+    "profilePicture": "https://sessionize.com/image/f620-400o400o1-Suu1CSFCXHg2BNnxnvBxHE.png",
+    "sessions": [
+      {
+        "id": 964115,
+        "name": "Going Beyond Obfuscation: Advanced Techniques for Protecting Android Apps"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/Sp4ghettiCode",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/edgeorge",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "6a7b0ee2-2d50-42b7-8225-1df145d255ea",
+    "firstName": "Eeva-Jonna",
+    "lastName": "Panula",
+    "fullName": "Eeva-Jonna Panula",
+    "bio": "Eeva-Jonna, or Eevis, is an accessibility specialist and senior Android developer. They are also Android GDE. Their passion is to share knowledge, and they speak and write a blog. When they're not doing that, they explore the beautiful Finnish nature either by foot or kayak.",
+    "tagLine": "Accessibility Specialist, Senior Android Developer",
+    "profilePicture": "https://sessionize.com/image/5730-400o400o1-SVVjQhkgm8NTQhUofxixAd.png",
+    "sessions": [
+      {
+        "id": 923463,
+        "name": "Creative Coding with Kotlin"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://linkedin.com/in/eevajonna",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "2d41d3fb-3321-4b47-a401-ae84a5de2423",
+    "firstName": "Huyen Tue",
+    "lastName": "Dao",
+    "fullName": "Huyen Tue Dao",
+    "bio": "Huyen Tue Dao is an Android developer and Google Developer Expert for Android. She currently works at Netflix and previously worked at Trello and Adobe. Huyen also co-hosts the \"Android Faithful\" and the \"Daily Tech News Show: Briefing\" podcasts on the DTNS network.\r\n\r\nHuyen lives in Denver, CO, though she is often found in the DMV (DC/Maryland/Virginia) area. When not programming, she is moving (kettlebells, HIIT, dance, yoga, strength) and gaming (video, board, card, mobile, anything).",
+    "tagLine": "Software Engineer @ Netflix | Co-host @ Android Faithful",
+    "profilePicture": "https://sessionize.com/image/65aa-400o400o1-n2AHF6pBXM6ML5n55i7UE9.jpg",
+    "sessions": [
+      {
+        "id": 928065,
+        "name": "Digging Deeper with Subcomposition  + Custom Compose Layouts"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/huyentuedao",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "98cbec51-f1d4-491d-956a-818f5a7f4d56",
+    "firstName": "Jolanda",
+    "lastName": "Verhoef",
+    "fullName": "Jolanda Verhoef",
+    "bio": "Jolanda is exploring the intersection of AI and mobile. She's particularly excited about the potential of intelligent agents and empowering developers to create powerful on-device experiences with tools like Gemini.",
+    "tagLine": "Android Developer Relations Engineer at Google",
+    "profilePicture": "https://sessionize.com/image/9a6d-400o400o1-B2MZe5MYjqGJ4S9FFFkKQo.jpg",
+    "sessions": [
+      {
+        "id": 1002957,
+        "name": "Build intelligent apps with Gemini on Android"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jolandaverhoef/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "1c163a41-865b-4915-b032-ef4942e2f47c",
+    "firstName": "Kristina",
+    "lastName": "Simakova",
+    "fullName": "Kristina Simakova",
+    "bio": "Kristina is an Engineering Manager at Google. She is managing Android Media Editing team. The team is working on Media3 Editing",
+    "tagLine": "Software Engineering Manager @ Google | Android Media Editing",
+    "profilePicture": "https://sessionize.com/image/54f0-400o400o1-JKUXVnLkVhFjBBfHNYM9UM.jpg",
+    "sessions": [
+      {
+        "id": 1000807,
+        "name": "Crafting delightful Camera & Media experiences"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/KristiSimakova",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/ksimakova/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "b4cf78c9-623b-4b8f-b676-097fb7802668",
+    "firstName": "Manuel",
+    "lastName": "Vivo",
+    "fullName": "Manuel Vivo",
+    "bio": "Manuel is a Staff Android Engineer at Bumble Inc. With previous experience at Capital One and Google, he currently focuses on App Architecture, Dependency Injection and Jetpack Compose.",
+    "tagLine": "Staff Android Engineer",
+    "profilePicture": "https://sessionize.com/image/c1d8-400o400o1-RK4xLyX59kJR9DRAZq4jZD.jpg",
+    "sessions": [
+      {
+        "id": 972249,
+        "name": "Collect Like a Pro: a deep dive on the lifecycle-aware coroutines APIs"
+      },
+      {
+        "id": 1057414,
+        "name": "The Future of Android...And How to Prepare For It"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/manuelvicnt",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/manuel-vicente-vivo-54498653",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "c16c95a9-0e07-4838-9cba-5d041aee4d14",
+    "firstName": "Rebecca",
+    "lastName": "Franks",
+    "fullName": "Rebecca Franks",
+    "bio": "Developer Relations Engineer at Google on the Jetpack Compose team. ",
+    "tagLine": "Developer Relations Engineer at Google",
+    "profilePicture": "https://sessionize.com/image/067d-400o400o1-7qfCV8pGuAaGPQGjAxmhzU.png",
+    "sessions": [
+      {
+        "id": 997968,
+        "name": "Building Androidify: an AI-powered Android experience"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/riggaroo",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/rebeccafranks/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "a82c6942-6e2b-4d80-9883-0b84b932d6ef",
+    "firstName": "Sebastian",
+    "lastName": "Aigner",
+    "fullName": "Sebastian Aigner",
+    "bio": "As a Kotlin and Compose Multiplatform Developer Advocate at JetBrains, Sebastian spends a lot of time thinking about how technology can advance and inspire people. When he first tried Kotlin, it was love at first sight. He is one of the hosts of the Talking Kotlin podcast, and creates videos for the official Kotlin YouTube channel. Sebastian loves to develop networked applications, uses Kotlin on a variety of platforms, and passionately tinkers on his programs until late into the night.",
+    "tagLine": "Developer Advocate at JetBrains",
+    "profilePicture": "https://sessionize.com/image/2ef9-400o400o1-XGxKBoqZvxxQxosrZHQHTT.png",
+    "sessions": [
+      {
+        "id": 968767,
+        "name": "Compose Multiplatform for iOS: Ready for Production Use"
+      },
+      {
+        "id": 1057414,
+        "name": "The Future of Android...And How to Prepare For It"
+      },
+      {
+        "id": 976652,
+        "name": "Kotlin by JetBrains, present and future"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/sebi_io",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/sebastian-aigner/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "e397fee8-078f-4694-8a1f-35b1d57f1fce",
+    "firstName": "Sebastiano",
+    "lastName": "Poggi",
+    "fullName": "Sebastiano Poggi",
+    "bio": "Emerging from the foggy plains of northern Italy 🇮🇹 after working at a smartwatch startup, Sebastiano moved with his curls to London 🇬🇧 💂 to do great things at AKQA and then Novoda. After a few years at JetBrains, he's now joined Google and is in Italy once again 🇮🇹. He really wishes he had more time to write technical articles on his blog, but he's live coding on Twitch in the meantime on https://codewiththeitalians.it",
+    "tagLine": "Staff UX Engineer at Google, working on Android Developer UX",
+    "profilePicture": "https://sessionize.com/image/ff9e-400o400o1-BPpvfRRxNbAKepJruufHDH.jpg",
+    "sessions": [
+      {
+        "id": 999945,
+        "name": "Shaders are awesome"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/seebrock3r",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/sebastianopoggi",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "b5b73a2f-d57d-4a42-b787-a93f4ca9ba79",
+    "firstName": "Simona",
+    "lastName": "Milanovic",
+    "fullName": "Simona Milanovic",
+    "bio": "Simona Milanovic works at Google as an Android Developer Relations Engineer, as part of the Jetpack Compose team. Before joining Google, Simona worked as an Android Dev in a variety of different industries - retail, transportation, banking, automotive & online dating. Aside from work, she loves to travel, read, organise stuff (😬), play music & video games and spend time with her fluffy pets.",
+    "tagLine": "Android Developer Relations Engineer @Google",
+    "profilePicture": "https://sessionize.com/image/ffb6-400o400o1-J2sMoXmDyVkv2JJ6ka71hz.png",
+    "sessions": [
+      {
+        "id": 1001179,
+        "name": "What's new in Android Studio's AI Agent"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/anomisSi",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/anomis/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "1a7e2934-9c78-430a-b161-c70cdde1fb5d",
+    "firstName": "Tor",
+    "lastName": "Norbye",
+    "fullName": "Tor Norbye",
+    "bio": null,
+    "tagLine": "Engineering Director",
+    "profilePicture": "https://sessionize.com/image/f1cb-400o400o1-RFJ2V4C8YocM46HmCrRdb2.jpg",
+    "sessions": [
+      {
+        "id": 1064832,
+        "name": "#TheAndroidShow - Google Leadership Keynote"
+      },
+      {
+        "id": 1064840,
+        "name": "#TheAndroidShow - Panel Discussion"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/tor-norbye/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "8ce6cf3a-735e-4a2a-b05f-e2081e5b6741",
+    "firstName": "Zac",
+    "lastName": "Sweers",
+    "fullName": "Zac Sweers",
+    "bio": "Zac is a mobile engineer with primary focus areas in Kotlin, OSS, Android, metaprogramming, and avoiding sniffly APIs. He’s the creator of a few open source projects like Circuit, Metro, CatchUp, AutoDispose, and active contributor to several more. Previously @ Slack, Uber, Flipboard",
+    "tagLine": "Kotlin/Mobile Person",
+    "profilePicture": "https://sessionize.com/image/6148-400o400o1-Hg7Cz4RYo6Nx34xgZgBUpG.jpg",
+    "sessions": [
+      {
+        "id": 1001316,
+        "name": "Navigating Dependency Injection with Metro"
+      },
+      {
+        "id": 1057414,
+        "name": "The Future of Android...And How to Prepare For It"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "3b1289fc-f706-4f8f-9061-c77e3e250223",
+    "firstName": "Adam",
+    "lastName": "Ahmed",
+    "fullName": "Adam Ahmed",
+    "bio": "Senior Android, mediocre cyclist, amateur home cook, and coffee nerd. He/Him 🌱",
+    "tagLine": "Senior Android Engineer",
+    "profilePicture": "https://sessionize.com/image/f7d8-400o400o1-7oCHTGPJr9X8QuBPVCh4Md.jpg",
+    "sessions": [
+      {
+        "id": 1000827,
+        "name": "The Impact of App Platform Teams"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/oheyadam",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/oheyadam",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "fa3231f1-52a8-4cef-a38c-e7877b690e4f",
+    "firstName": "Ajesh",
+    "lastName": "Pai",
+    "fullName": "Ajesh Pai",
+    "bio": "Ajesh R is a Developer Advocate at Google, specializing in Android performance tools like R8 and Baseline Profiles. With 9 years of experience developing high-quality Android applications at top tech companies, he is passionate about helping developers build faster and more efficient apps.",
+    "tagLine": "Google - Developer Relations Engineer.",
+    "profilePicture": "https://sessionize.com/image/452a-400o400o1-h45atTLhjpdwN4mAx2Sqwz.jpg",
+    "sessions": [
+      {
+        "id": 998272,
+        "name": "Low-effort, High-impact Android performance wins"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/ajeshrpai",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/ajeshrpai/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "a82de654-53d7-4c16-989a-5efddf36983e",
+    "firstName": "Akshay",
+    "lastName": "Chordiya",
+    "fullName": "Akshay Chordiya",
+    "bio": "Akshay Chordiya is Google Developer Expert for Android & Kotlin | Android Developer @ Marshmallow 🚗 and Kotlin Enthusiast.\r\nHe is an active community speaker who is mostly found talking about Android and Kotlin. He is an avid blogger and author of “Kotlin Blueprints” book and instructor at Caster.IO",
+    "tagLine": "Android Developer @ Marshmallow | Public Speaker | Kotlin Lover | Co-Author of Kotlin Blueprints",
+    "profilePicture": "https://sessionize.com/image/0dba-400o400o1-nsw3EjRkAQ2X2dDbT3ZJat.jpg",
+    "sessions": [
+      {
+        "id": 1037125,
+        "name": "Boosting Compose UI from Sluggish to Snappy"
+      },
+      {
+        "id": 991858,
+        "name": "Form Frenzy to Form Framework"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/Akshay_Chordiya",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/akshaychordiya/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "ac9cef8a-3072-4e52-8064-a5155be542b0",
+    "firstName": "Alessandro",
+    "lastName": "Mautone",
+    "fullName": "Alessandro Mautone",
+    "bio": "I started coding around the age of 18 and immediately fell in love with it. Since I was always passionate about mobile (first with Nokia and their Symbian and then with Android), it was natural for me to continue on that path. I started working in a small agency in South Italy where I had the opportunity to work on a lot of projects, then decided to expand my horizons and moved to Amsterdam where I joined WeTransfer on an incredible 5 years journey. After that, I decided to pursue an industry I have at heart: bikes! That's how I joined Canyon.\r\nNowadays I work in yet another field, building the future of hydration at Aquablu through smart water dispensers.\r\n\r\nParticular signs: I love sports in general, I am a regular runner and cyclist, and since love everything that flies I am a proud paraglider!",
+    "tagLine": "Tech Lead | Senior Android Engineer @Aquablu",
+    "profilePicture": "https://sessionize.com/image/5a4a-400o400o1-sdZRTXLcbBKo5emNmNq9kc.jpg",
+    "sessions": [
+      {
+        "id": 1052570,
+        "name": "The DX Factor: From Developer Experience to Business Value"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/Alexs784",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/alexs784",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "fede7d10-3046-4756-aa83-caee127b893f",
+    "firstName": "Alex",
+    "lastName": "Chmyr",
+    "fullName": "Alex Chmyr",
+    "bio": "Alex is an Android Expert Builder living in the UK, who spent more than a decade of his life building Android applications and leading teams of engineers who build Android applications. Worked for companies like INQ Mobile, Monitise, Checkout.com, HSBC, Sky, and Hive. Recently he became a Technical Editor for the Kodeco.com learning platform.",
+    "tagLine": "Android Expert Builder",
+    "profilePicture": "https://sessionize.com/image/3d1f-400o400o1-3QSmLBZ1gpg2pdUHGDfGfu.jpg",
+    "sessions": [
+      {
+        "id": 1037126,
+        "name": "Defending Android Apps from AI Threats"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/acm0x",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/alex-chmyr/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "96357db4-3623-42e2-a773-8d7de9a292f5",
+    "firstName": "Andrea",
+    "lastName": "Della Porta",
+    "fullName": "Andrea Della Porta",
+    "bio": "Born in Rome in 1994, passionate about mobile development since forever. Andrea has been a technology enthusiast for as long as he can remember. He started developing his first Java programs in his early high school years, but with the advent of smartphones, he quickly fell in love with the mobile world. His experience started in Switzerland for an Android project in the medical field and continued for large companies such as NTT Data and Deloitte, until he got to his current Cegeka. Over the years he has developed applications with large user bases for various industries, specializing in native Android development, Flutter and now Kotlin Multiplatform.\r\nHis life is not only programming, but also football and padel!",
+    "tagLine": "Mobile Technical Leader @ Cegeka",
+    "profilePicture": "https://sessionize.com/image/ee34-400o400o1-WZpt2cFNVGhBUbioMTX1cK.jpg",
+    "sessions": [
+      {
+        "id": 914208,
+        "name": "Coroutine Suspension Mechanics: The State Machine within"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/AndreaDellaPor5",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/andrea-della-porta-01/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "694a44f0-df13-4cfd-a932-03ec30c23017",
+    "firstName": "Andrei",
+    "lastName": "Belous",
+    "fullName": "Andrei Belous",
+    "bio": "Degree in mechanical engineering but passion in software. Worked in different software industries now mainly focusing on Android Development. Have experience working on small apps as well as on large projects. For the last few years worked very closely with Ads in android - I do have lots to tell about 3rd party SDKs integration into mobile app. ",
+    "tagLine": "Senior Software Engineer",
+    "profilePicture": "https://sessionize.com/image/3a4d-400o400o1-HFvdA6eyYQU1pVpGyWv8cw.jpg",
+    "sessions": [
+      {
+        "id": 999382,
+        "name": "Nasty Dependencies: Surviving and fixing bugs in 3rd-party libraries"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/abelous",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "1e19e15d-18c9-4cd9-82b2-280120a8c8a6",
+    "firstName": "Andrei",
+    "lastName": "Shikov",
+    "fullName": "Andrei Shikov",
+    "bio": ".",
+    "tagLine": "Compose @ Google",
+    "profilePicture": "https://sessionize.com/image/0af8-400o400o1-5d-18c9-4cd9-82b2-280120a8c8a6.6f94432f-c80a-4dfc-b910-0e9e51864072.jpg",
+    "sessions": [
+      {
+        "id": 1000650,
+        "name": "Make your composition pause"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/shikasd_",
+        "linkType": "Twitter"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "aa3c1d81-8a4b-433b-91c5-6325bc2e3a38",
+    "firstName": "Anique",
+    "lastName": "Sayed",
+    "fullName": "Anique Sayed",
+    "bio": "Anique is a cybersecurity expert with extensive experience in enterprise security and risk management. Anique helps organisations protect their mobile ecosystems from evolving threats. With a background in consulting and a deep understanding of cybersecurity challenges, Anique specialises in bridging the gap between technical innovation and business security needs.",
+    "tagLine": "Director UK/I/Northern EU - Zimperium ",
+    "profilePicture": "https://sessionize.com/image/ee0e-400o400o1-WmoA16aFAmgPFHqnWQCKfP.png",
+    "sessions": [
+      {
+        "id": 1029536,
+        "name": "When Attackers Go Mobile-First: What Developers Need to Know"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "c47c55f4-4e2a-4286-88d6-43194aac7918",
+    "firstName": "Anna",
+    "lastName": "Nikulina",
+    "fullName": "Anna Nikulina",
+    "bio": "I am an Android developer who has been in the field since before Android Studio existed, with a deep understanding of both technical development and leadership. Over the years, I’ve led teams of software engineers, managed cross-feature and cross-platform teams, and successfully navigated communication across various technical and business roles. I have also spoken at local meet-ups, sharing insights on a variety of technical topics (though not specifically on this one).",
+    "tagLine": "Lead of Software Engineering team",
+    "profilePicture": "https://sessionize.com/image/383b-400o400o1-JadN6mNNc7UEYZsP9ANH2w.jpg",
+    "sessions": [
+      {
+        "id": 1037147,
+        "name": "Engineering Communication: The Leader's Playbook for Developing High-Impact ICs"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "66fbb80a-cd18-4ba1-931d-d070d060ab95",
+    "firstName": "Arnaud",
+    "lastName": "Giuliani",
+    "fullName": "Arnaud Giuliani",
+    "bio": "Arnaud has over 18 years of experience in software engineering, spanning roles in developing Java/JVM systems and leading Android application projects for startups. He has served as both a Senior Developer and Tech Lead, applying his expertise across various sectors.\r\n\r\nSince 2016, he has been an active speaker on topics such as Kotlin, Android Architecture, and Koin, and in 2020, he was recognized as a Google Developer Expert for Kotlin.\r\n\r\nIn 2017, Arnaud initiated the development of Koin (https://insert-koin.io/), a lightweight dependency injection framework that has become well-known in the Kotlin ecosystem. \r\n\r\nBy late 2022, he co-founded Kotzilla (https://kotzilla.io/), a company focused on building developer tools and SaaS platforms for Kotlin and mobile developers.",
+    "tagLine": "Co-founder of Kotzilla - Koin Project Lead - Kotlin GDE",
+    "profilePicture": "https://sessionize.com/image/3b0c-400o400o1-0a-cd18-4ba1-931d-d070d060ab95.277e5b69-b91f-444c-acd0-cd915945822e.jpg",
+    "sessions": [
+      {
+        "id": 1051795,
+        "name": "Performance Killers Exposed: Live App Architecture Debugging with Kotzilla & Koin"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/arnogiu",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://linkedin.com/in/arnaud-giuliani-0b2b73b",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "76fd6ec2-e048-40eb-907e-b00d2f3ae6a2",
+    "firstName": "Artemiy",
+    "lastName": "Sobolev",
+    "fullName": "Artemiy Sobolev",
+    "bio": "Artemiy Sobolev is a software engineer and a veteran of many UI toolkit wars. He was so fond of Swift(UI) that when he first saw Kotlin, he thought, \"Wait, I know this language!\" This sense of déjà vu sparked his journey into Jetpack Compose. He has since used it to architect and deliver the foundational List component for the Wear UI library as part of its major redesign, and is here to share some stories from the declarative UI front lines.",
+    "tagLine": "Software Engineer at Google",
+    "profilePicture": "https://sessionize.com/image/e36e-400o400o1-RuNVbqqYNgBHYJ1Td6i3gh.jpg",
+    "sessions": [
+      {
+        "id": 1001590,
+        "name": "How Hard Can a List Be? A Tale of APIs, Perf, and People"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "10659767-356c-4cd5-ba9c-12cec7a3ce79",
+    "firstName": "Ashley",
+    "lastName": "Davies",
+    "fullName": "Ashley Davies",
+    "bio": "Google Developer Expert for Android and Kotlin, enthusiastic public speaker, senior engineer, Kotlin aficionado, Multiplatform manipulator, prolific facilitator of cute cat photographs, spends more time travelling than working (he/him)",
+    "tagLine": "Senior Android Developer",
+    "profilePicture": "https://sessionize.com/image/29f9-400o400o1-Vcm3WTHo4f6iT85wrGnmfc.jpg",
+    "sessions": [
+      {
+        "id": 913065,
+        "name": "Beyond the UI: Compose as a Foundation for Multiplatform Apps"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/ash-davies-8290b3268/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "a25fe46c-6e90-4157-bf68-074baf1b4083",
+    "firstName": "Ask",
+    "lastName": "Android ",
+    "fullName": "Ask Android",
+    "bio": "Android Developer Relations (DevRel) supports external Android developers by helping them build successful apps and grow their careers within the Android ecosystem, while also providing feedback to Google's internal product and engineering teams. The DevRel team creates resources like documentation, code labs, and events, advocates for the developer community's needs, and fosters relationships with developers through programs like Google Developer Experts (GDEs) and Google Developer Groups (GDGs). ",
+    "tagLine": "Android Developer Relations Team Members",
+    "profilePicture": "https://sessionize.com/image/81fc-400o400o1-DCvuvSsV8pNPEpLKJsns4s.jpg",
+    "sessions": [
+      {
+        "id": 1051974,
+        "name": "Ask Android Office Hours"
+      },
+      {
+        "id": 1051971,
+        "name": "Ask Android Office Hours"
+      },
+      {
+        "id": 1051981,
+        "name": "Ask Android Office Hours"
+      },
+      {
+        "id": 1051983,
+        "name": "Ask Android Office Hours"
+      },
+      {
+        "id": 1051985,
+        "name": "Ask Android Office Hours"
+      },
+      {
+        "id": 1051986,
+        "name": "Ask Android Office Hours"
+      },
+      {
+        "id": 1051987,
+        "name": "Ask Android Office Hours"
+      },
+      {
+        "id": 1051989,
+        "name": "Ask Android Office Hours"
+      },
+      {
+        "id": 1051990,
+        "name": "Ask Android Office Hours"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "8e2c2869-4beb-4868-8651-8567219ea947",
+    "firstName": "Aurimas",
+    "lastName": "Liutikas",
+    "fullName": "Aurimas Liutikas",
+    "bio": "Aurimas is a software engineer at Google working on AndroidX libraries. The need to write efficient code has been instilled in him through his work on Chrome for Android, and later Android OS itself. This drive continued when taking on the build and test infrastructure for AndroidX - one of the largest set of open source libraries built using Gradle. Aurimas enjoys doing talks, blog posts, and generally pushing the Gradle ecosystem forward.",
+    "tagLine": "Software Engineer at Google / Gradle Fellow",
+    "profilePicture": "https://sessionize.com/image/ff64-400o400o1-P4o6kQZrnac97zcfbJWpRV.jpg",
+    "sessions": [
+      {
+        "id": 919490,
+        "name": "The Benevolent Gradle Overlord: Keeping Order"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/liutikas",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "6b808c1f-836d-4349-9585-a89355dfb8d0",
+    "firstName": "Balázs",
+    "lastName": "Gerlei",
+    "fullName": "Balázs Gerlei",
+    "bio": "Balázs is a software engineer skilled in software architectural design, mobile security, effective product development and agile methodologies. His passion is creating intuitive, experience-focused user interfaces. He is always hungry for more knowledge and happy to share what he learns with others.  He likes mentoring and being an enabler in a team. He is a co-organizer of the Android Budapest meetup group. Outside of work he enjoys cycling, photography, cars and coffee.",
+    "tagLine": "Senior Software Engineer @ Nevis Security",
+    "profilePicture": "https://sessionize.com/image/578f-400o400o1-431603bd-753a-4e59-9fe6-4ed52e29e22e.jpg",
+    "sessions": [
+      {
+        "id": 997709,
+        "name": "Overcoming JavaScript Unsecurities in WebViews"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/balazsgerlei",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/balazsgerlei",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "e869461e-b6fb-43e5-a89c-033da87008c0",
+    "firstName": "Ben",
+    "lastName": "Weiss",
+    "fullName": "Ben Weiss",
+    "bio": "Improving Android Developer's experience, one technology at a time.",
+    "tagLine": "Android Developer Relations at Google",
+    "profilePicture": "https://sessionize.com/image/8899-400o400o1-GQJu2EdAHAEgFUwBq8bF1o.jpg",
+    "sessions": [
+      {
+        "id": 998272,
+        "name": "Low-effort, High-impact Android performance wins"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/keyboardsurfer",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/keyboardsurfer",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "942a2cef-c34f-4385-b45b-390da94efadd",
+    "firstName": "Cagdas",
+    "lastName": "Caglak",
+    "fullName": "Cagdas Caglak",
+    "bio": "Hello, I’m Cagdas. I have been developing Android applications for over 9 years, and I currently work as a Lead Software Engineer at JPMorgan Chase & Co. I have experience in scaling applications with Kotlin, Jetpack Compose, and architectural design.\r\n\r\nI have a particular interest in code generation, screenshot testing, and Clean Architecture. My focus is on creating solutions that speed up development processes and reduce maintenance costs for teams.",
+    "tagLine": "Lead Software Engineer at JPMorgan Chase & Co.",
+    "profilePicture": "https://sessionize.com/image/5837-400o400o1-pFUjG1mSG6CkuCJixoxZaQ.jpg",
+    "sessions": [
+      {
+        "id": 960896,
+        "name": "Android Screenshot Testing on Autopilot"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/cagdascaglak",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/cagdascaglak/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "1ed7526e-e381-443b-ab4a-d1d563cbef00",
+    "firstName": "Chiara",
+    "lastName": "Chiappini",
+    "fullName": "Chiara Chiappini",
+    "bio": "Chiara is is an Android Developer Relation Engineer at Google. She is passionate about Wearables. Outside of work she loves running.",
+    "tagLine": "Google, Developer Relation Engineer, Android",
+    "profilePicture": "https://sessionize.com/image/1348-400o400o1-Tm6P4FNo9qFRpYzevaTgia.jpg",
+    "sessions": [
+      {
+        "id": 1001499,
+        "name": "Build a modern and expressive Wear OS app"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/chiarachiappini/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "f53882b1-df66-4d6c-9ec1-888badcdd224",
+    "firstName": "Chris",
+    "lastName": "Ward",
+    "fullName": "Chris Ward",
+    "bio": "Chris started coding life as a full-stack developer and moved between all sorts of weird and wonderful disciplines and industries before he settled on Android. In more recent years he moved into management, as both an EM and head of engineering for mobile teams. In addition to coding life, he's been an elected official in the UK, had a key role in legalising same-sex marriage in the UK through his LobbyALord app, and addressed the UN Human Rights Council in Geneva on atrocities against LGBT+ people abroad. He writes and speaks about his experience of being diagnosed with ADHD late in life and how he deals with the unique challenges neurodivergency brings to an individual working in tech. He lives in Berlin with his cat and his husband and has a mid-life-crisis friendship with crows.",
+    "tagLine": "Head of Mobile Development Empowerment, 1&1 Mail and Media",
+    "profilePicture": "https://sessionize.com/image/6ab0-400o400o1-fXpHAYcjLUrVfFzG5KEoNa.jpg",
+    "sessions": [
+      {
+        "id": 1001574,
+        "name": "Systems Design interviews for people who hate Systems Design interviews"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/chris-ward-88822623/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "c1e7c93f-3d9c-48d4-a9ae-770f38c91f02",
+    "firstName": "Chris",
+    "lastName": "Warrington",
+    "fullName": "Chris Warrington",
+    "bio": "I've been working on the Android Studio team on build tooling since 2014, and am the joint TL for AGP and the integration of AGP in Android Studio.",
+    "tagLine": "Software Engineer on the Android Gradle Plugin",
+    "profilePicture": "https://sessionize.com/image/e34a-400o400o1-E6i9wxsqn6rDqjkqnfcsZs.jpg",
+    "sessions": [
+      {
+        "id": 981253,
+        "name": "What's new in AGP 9.0 and beyond"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "cf8cf4a7-c6af-45dc-8519-4cb7fd059692",
+    "firstName": "Clara",
+    "lastName": "Bayarri",
+    "fullName": "Clara Bayarri",
+    "bio": " lead the Android Toolkit team, developing the core Android libraries for modern development: Jetpack Compose and Architecture Components\r\n\r\nI co-founded Jetpack Compose, our solution for declarative UI development on Android.",
+    "tagLine": "Engineering lead for Android Toolkit at Google",
+    "profilePicture": "https://sessionize.com/image/296e-400o400o1-QZRYoBbYayWmMcwV4qD9Z.jpg",
+    "sessions": [
+      {
+        "id": 1064832,
+        "name": "#TheAndroidShow - Google Leadership Keynote"
+      },
+      {
+        "id": 1064840,
+        "name": "#TheAndroidShow - Panel Discussion"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "f4d5dca4-3fc1-4b55-af3d-ab2e72220472",
+    "firstName": "Dawid",
+    "lastName": "Wiącek",
+    "fullName": "Dawid Wiącek",
+    "bio": "Dawid is a software engineer with extensive experience in mobile development and beyond. While his foundation is in Android and the full mobile lifecycle, his work spans multiple technologies and platforms, focusing on building efficient, scalable solutions. Passionate about discovering and applying new tools, he is also deeply interested in security aspects of software, ensuring systems are both innovative and safe. Dawid enjoys exploring how different technologies connect, always aiming to deliver practical innovation in the ever-evolving world of software. He is currently working as a Foundation Team Lead at TUI.",
+    "tagLine": "Senior Software Engineer",
+    "profilePicture": "https://sessionize.com/image/3bb5-400o400o1-Hj5miDpHnzJZscthTaYqd5.jpg",
+    "sessions": [
+      {
+        "id": 909929,
+        "name": "Driving App Reliability with Real-Time Monitoring and SLIs"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://uk.linkedin.com/in/dawid-wiącek-545bb0110",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "f589d95b-8262-4337-b6c8-78b4701afa3a",
+    "firstName": "Dean",
+    "lastName": "Djermanović",
+    "fullName": "Dean Djermanović",
+    "bio": "Dean is an Android Engineer based in Zagreb, Croatia. He works as an Android consultant and freelancer. With 8 years of experience in Android development, he focuses on building real-world products for clients and leading mobile teams.\r\n\r\nIn the past, Dean contributed to numerous tutorials and Android books as part of the kodeco.com (formerly RayWenderlich.com) tutorial team. While he used to be more active in writing and content creation, these days he’s more focused on shipping features and solving real-world problems. He occasionally speaks at tech meetups and conferences.\r\n\r\nOutside of work, he enjoys biking, boxing and hitting the gym.",
+    "tagLine": "Android Tech Lead & Consultant",
+    "profilePicture": "https://sessionize.com/image/2864-400o400o1-osD3u84jvVv4WzyNQir7N.jpg",
+    "sessions": [
+      {
+        "id": 1037121,
+        "name": "Koog Roundtable: Advancing Kotlin Agent Development"
+      },
+      {
+        "id": 988333,
+        "name": "Building a Weather Agent on Android with Koog"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/dean_95_",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/deandjermanovic/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "a07ae229-08f2-4f4a-a0a7-fb54d4ffd5f0",
+    "firstName": "Dingkui",
+    "lastName": "Jiang",
+    "fullName": "Dingkui Jiang",
+    "bio": "Android developer at ByteDance, built the offline anti-degradation system from scratch and worked on platform stability and performance improvements. Recently focused on scaling Jetpack Compose adoption and building monitoring, measurement, and tuning workflows to ensure high performance in large, high-traffic Android projects.",
+    "tagLine": "TikTok, Senior Software Engineer@TikTok Social",
+    "profilePicture": "https://sessionize.com/image/f401-400o400o1-V5XkEQH1ShFxSzqSnUhoHr.jpg",
+    "sessions": [
+      {
+        "id": 1000854,
+        "name": "From Debugging to Real-World Tuning: A Practical Guide to Compose Performance"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "9aa1160b-ce4f-4992-a1ad-b6da7d62c033",
+    "firstName": "Dmitry",
+    "lastName": "Kandalov",
+    "fullName": "Dmitry Kandalov",
+    "bio": "Dmitry has been writing software since DOS times. He spent the last 20 years or so in Java lands, working with server-side Kotlin using Extreme programming practices for the last few years.",
+    "tagLine": "Software Developer",
+    "profilePicture": "https://sessionize.com/image/fc09-400o400o1-DGR5B38QUBwQDNgjdaFb3P.jpg",
+    "sessions": [
+      {
+        "id": 941380,
+        "name": "47 Refactorings in 45 minutes"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/dmitrykandalov",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/kandalov",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "c24d26ff-8a59-4954-b768-fcd09d8bb0a3",
+    "firstName": "Domen",
+    "lastName": "Lanišnik",
+    "fullName": "Domen Lanišnik",
+    "bio": "Experienced Senior Android Engineer with over 10 years of experience developing large-scale mobile applications. Currently working at DuckDuckGo. Actively contributing to the developer community through technical blog posts, mentoring, and talks.",
+    "tagLine": "Senior Android Developer, DuckDuckGo",
+    "profilePicture": "https://sessionize.com/image/dd42-400o400o1-HjmP5LKvLhdxLwQK4uMRy9.jpg",
+    "sessions": [
+      {
+        "id": 980634,
+        "name": "Guide to Foreground Services on Android"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/DomenLanisnik",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/domenlanisnik/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "b8e52efe-7709-4af8-8e97-cb07860b8e24",
+    "firstName": "Enrico Bruno",
+    "lastName": "Del Zotto",
+    "fullName": "Enrico Bruno Del Zotto",
+    "bio": "Enrico B. Del Zotto is a senior software developer living and working between London and Italy.\r\nCurrently leading the Android mobile team at New Look. Before, SDE at Amazon for the Ring brand, and previously at TUI.",
+    "tagLine": "Lead android developer",
+    "profilePicture": "https://sessionize.com/image/1f5d-400o400o1-R2uEhijcicdAatvEFiX5sY.jpg",
+    "sessions": [
+      {
+        "id": 909929,
+        "name": "Driving App Reliability with Real-Time Monitoring and SLIs"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/enricobdelzotto",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/lupsyn/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "79823093-1b16-4a2b-b0a9-ea4cd25b92f5",
+    "firstName": "Erik",
+    "lastName": "Hellman",
+    "fullName": "Erik Hellman",
+    "bio": "With more than 25 years of writing software, and 16 working on Android in various forms, Erik has plenty of experience to share. He works as a freelance software developer from his home in Stockholm, Sweden. When he's not working he is unsuccessfully trying to herd his two cats or trying to figure out how to maintain his house.",
+    "tagLine": "Freelance software engineer",
+    "profilePicture": "https://sessionize.com/image/d66a-400o400o1-93-1b16-4a2b-b0a9-ea4cd25b92f5.4cc61ad2-1d12-4dab-81b4-6c2818bbe6de.jpg",
+    "sessions": [
+      {
+        "id": 1057414,
+        "name": "The Future of Android...And How to Prepare For It"
+      },
+      {
+        "id": 1001379,
+        "name": "3D content with Compose Multiplatform"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/ErikHellman",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/erikhelllman/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "cc0bd9e9-1c5b-4b43-bf94-14ead28ee4da",
+    "firstName": "Erik",
+    "lastName": "Kerber",
+    "fullName": "Erik Kerber",
+    "bio": "Erik works on builds, tools, and developer experience at Slack. \r\n\r\nA longtime Apple platform developer, Erik has recently been working with Bazel to build amazing tools and workflows for Apple and Android teams alike.",
+    "tagLine": "Mobile @ Slack",
+    "profilePicture": "https://sessionize.com/image/dafe-400o400o1-UeQ4H58wpjjE9muzvcX8DW.jpg",
+    "sessions": [
+      {
+        "id": 976641,
+        "name": "Bazel on Android: The Good, The Bad and The Ugly"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/erikkerber",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/erikkerber/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "7177050a-cefb-4d69-95f1-eed87ae675cf",
+    "firstName": "Eyad",
+    "lastName": "Zebdeh",
+    "fullName": "Eyad Zebdeh",
+    "bio": "Eyad is an Android Engineer with around 8 years of experience, He worked at several companies in Jordan and is currently working at PAYBACK in Germany. He is passionate about building robust mobile apps and SDKs using native Android and KMP, with a focus on quality, maintainability and testability.",
+    "tagLine": "PAYBACK, Android Engineer",
+    "profilePicture": "https://sessionize.com/image/c2f8-400o400o1-Ezh2hZHmWMJZHEsr9MvhGp.jpg",
+    "sessions": [
+      {
+        "id": 997865,
+        "name": "Kover Your Code: A Practical guide to Android Test Coverage"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/eyadzebdeh",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "0e28eaf0-f8b6-4475-a3be-f3ce49f2d1ec",
+    "firstName": "Fanny",
+    "lastName": "Demey",
+    "fullName": "Fanny Demey",
+    "bio": "Fanny is a freelance mobile developer and an accessibility expert. She cares about people and the planet and decided 4 years ago to work exclusively on project with a positive impact. \r\n\r\nShe also helps various companies to meet accessibility criteria and enjoys enhancing user experience (UX) from an accessibility perspective.\r\n\r\nIn 2023, she authored a book on Jetpack Compose, and she is now recognized as a Google Developer Expert.",
+    "tagLine": "Mobile Engineer / Accessibility expert - Freelance ",
+    "profilePicture": "https://sessionize.com/image/3207-400o400o1-p3vSnwjJj1ZqpiM7b8m7cT.jpg",
+    "sessions": [
+      {
+        "id": 1000997,
+        "name": "UX & Cognitive Accessibility: Making User Experiences Truly Simple"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/fannydemey",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "0b65f68e-972b-41de-ae7a-92a2f77893c3",
+    "firstName": "Florian",
+    "lastName": "Mierzejewski",
+    "fullName": "Florian Mierzejewski",
+    "bio": "Software engineer with 10+ YoE and a strong mobile background. I’ve worked in agencies and startups for widely different clients from various countries, on an even wider range of projects. From greenfield to enormous untested legacy codebases, I’ve seen horror and glory while repeatedly managing to have a positive impact. Eternal learner, you’ll always find me with a book, listening to a podcast or at a local meetup to improve what I know or discover something I don’t. I aim to always write simple and readable code, apply best practices, share knowledge, pair program, and mentor with a good dose of empathy and compromises.",
+    "tagLine": "Staff Engineer @ Qonto",
+    "profilePicture": "https://sessionize.com/image/8501-400o400o1-hFqrHAvjuic9auvyU9DttH.jpg",
+    "sessions": [
+      {
+        "id": 954542,
+        "name": "No More \"Someone Else’s Problem\": Tackling Tech Debt at Scale"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/florianmski/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "ecfbd802-0270-4eed-899f-1407946f3724",
+    "firstName": "Greg",
+    "lastName": "Astley",
+    "fullName": "Greg Astley",
+    "bio": "For more than a decade and a half, I have been solving complex problems in the world of software. As a Senior Engineer at Autotrader, I'm at the forefront of mobile innovation, working on challenging projects that use Kotlin Multiplatform, Jetpack Compose, and advanced Gradle techniques. With over six years dedicated to the Android ecosystem, I enjoy sharing my expertise to help other developers build better, more efficient applications (and write better tests!)",
+    "tagLine": "Senior Android Engineer at Autotrader UK",
+    "profilePicture": "https://sessionize.com/image/1b28-400o400o1-TiTBunpCTh449Y4K19xG8o.png",
+    "sessions": [
+      {
+        "id": 977259,
+        "name": "Views, Compose, Multiplatform - Oh My!"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "9947caa5-35ad-44bc-b546-f92e21113f1c",
+    "firstName": "Greg",
+    "lastName": "Fawson",
+    "fullName": "Greg Fawson",
+    "bio": "Supporting Android developer communities worldwide through e-Learning, skill-building events, conferences and certification programs. Over 20 years driving technology and innovation in the semiconductor, consumer electronics, streaming media and software development industries. Fell in love with coding and tech in 1982 when Timex launched the Sinclair 1000 computer. Started coding in BASIC and saved code to cassette tapes. Crazy how far we have come!",
+    "tagLine": "CEO",
+    "profilePicture": "https://sessionize.com/image/a0d9-400o400o1-1393af0b-85bb-4bc3-95a7-e0093f0519f2.jpg",
+    "sessions": [
+      {
+        "id": 1057419,
+        "name": "Welcome Address & Kickoff"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "Twitter",
+        "url": "https://twitter.com/droidcon?lang=en",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/gregfawson/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "0667c63d-35e1-40cb-b292-f0137098f764",
+    "firstName": "Hazid",
+    "lastName": "Mangroe",
+    "fullName": "Hazid Mangroe",
+    "bio": "As a technology leader with over 15 years of experience, I’ve always been passionate about driving growth and operational excellence across enterprise software companies. Currently, I lead Sentry’s EMEA business, helping developer teams achieve full-stack observability with our powerful error tracking and performance monitoring solutions. My goal is to ensure developers can quickly pinpoint issues in their applications, solve them faster, and continuously learn from their code—ultimately boosting software reliability and customer satisfaction.",
+    "tagLine": "Head of EMEA",
+    "profilePicture": "https://sessionize.com/image/f08f-400o400o1-fBhenD3ko5AHiJjSrghXAX.jpg",
+    "sessions": [
+      {
+        "id": 1050809,
+        "name": "AI Developer Productivity Tooling: Beyond the Hype and Hyperbole. What's Working? What's Not"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://linkedin.com/in/hazidmangroe/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "1ab84c5e-b70c-4180-8f3d-a84f11691917",
+    "firstName": "Indermohan",
+    "lastName": "Singh",
+    "fullName": "Indermohan Singh",
+    "bio": "Indermohan Singh is Lead Developer Advocate working at Dynatrace in Austria. He is Ionic Developer Expert and Auth0 Ambassador and authored Ionic Blueprint 2 and Ionic Cookbook. Before joining Dynatrace, he worked as a JavaScript developer in Austria and India. He loves to do long-distance running, cook Indian food, and sing. When not in front of the computer, he plays his Harmonium or Tanpura and sings Indian songs.",
+    "tagLine": "Lead Developer Adovcate",
+    "profilePicture": "https://sessionize.com/image/3d8f-400o400o1-h94iXd8h5dKTVnHh51Wcwt.jpg",
+    "sessions": [
+      {
+        "id": 1037109,
+        "name": "Web app, PWA, hybrid app or a native app? How to decide what to use."
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/imsinghk7",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/indermohan-singh/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "2ff64454-b5f4-445f-af3a-37ac56378c94",
+    "firstName": "Ioannis",
+    "lastName": "Anifantakis",
+    "fullName": "Ioannis Anifantakis",
+    "bio": "Hi, I am Ioannis, a Software Engineer whose 23-year industry career journey began in Windows Desktop Development and Database Design, evolving into Android Development driven by my passion for mobile technology.\r\n\r\nAs a dedicated Computer Science educator, content creator, and fervent advocate for lifelong learning and knowledge sharing, I have been speaking at various technology events since 2016, maintaining an active YouTube channel, and publishing articles on Medium to demystify Android, Machine Learning, and programming concepts for fellow developers.",
+    "tagLine": "Senior Engineer @ Deloitte Digital",
+    "profilePicture": "https://sessionize.com/image/c579-400o400o1-273c253c-425d-46c4-98c8-c5b30797518c.jpg",
+    "sessions": [
+      {
+        "id": 914208,
+        "name": "Coroutine Suspension Mechanics: The State Machine within"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/ioannisa",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/anifantakis",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "6624cb6c-7fc4-4495-a87f-8060e88d7d18",
+    "firstName": "Jack",
+    "lastName": "Adams",
+    "fullName": "Jack Adams",
+    "bio": "I’m a Senior Android Engineer at Trainline, the UK’s leading rail app, with previous experience at a major UK credit card company. With 4 years experience in Android development, I’m passionate about building scalable architectures and working within large teams. Outside of work, I enjoy Muay Thai and chess as well as keeping up with the latest news in the rocket industry.",
+    "tagLine": "Senion Android Engineer at Trainline",
+    "profilePicture": "https://sessionize.com/image/c46b-400o400o1-7GgvUJAM5wAcFiyrHLAzdc.jpg",
+    "sessions": [
+      {
+        "id": 1001580,
+        "name": "Measuring and enforcing app health at scale"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jack-adams-444874220",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "ce796919-a8d8-438e-a0b6-900ac554f98e",
+    "firstName": "Jaewoong",
+    "lastName": "Eum",
+    "fullName": "Jaewoong Eum",
+    "bio": "A Google Developer Expert (GDE) for Android, Kotlin, and Firebase. He has created over 80 open-source libraries and projects, which collectively achieve more than 15 million downloads annually by developers worldwide. An author of the Manifest Android Interview book.",
+    "tagLine": "RevenueCat, Senior Developer Advocate",
+    "profilePicture": "https://sessionize.com/image/5532-400o400o1-Sp9ErY3Nz63F1ZaJTpWuLT.png",
+    "sessions": [
+      {
+        "id": 1050874,
+        "name": " Beyond the App: How Can Android Developers Best Contribute to Open Source Libraries?"
+      },
+      {
+        "id": 1057414,
+        "name": "The Future of Android...And How to Prepare For It"
+      },
+      {
+        "id": 1050877,
+        "name": "From Hobby to Income: Unlocking App Monetisation"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/github_skydoves",
+        "linkType": "Twitter"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "2660def8-e7a5-45e2-ae7b-558c9eb89665",
+    "firstName": "James",
+    "lastName": "Cullimore",
+    "fullName": "James Cullimore",
+    "bio": "● Software / Application / Mobile Developer with experience in Java, Kotlin, Android, Web & Fullstack Development\r\n● Creator of open source projects such as StreamingYorkie, blackforest-woodburnings.de & Lazy Shortcuts\r\n● Developer of hansgrohe home, hansgrohe SmartExpert, farmerJoe & lexoffice\r\n● Software development freelancer & technology hobbyist\r\n● Android Instructor & Independent Writer\r\n● Extensive knowledge in new technologies with keenness to learn more\r\n\r\n● Married with 2 children\r\n● MMA enthusiast",
+    "tagLine": "Freelance Android Developer",
+    "profilePicture": "https://sessionize.com/image/01c4-400o400o1-Yr6szo9VDCuyrmhdDfoXb.jpg",
+    "sessions": [
+      {
+        "id": 1037117,
+        "name": "Wear OS Was Supposed to Be Easy, Right?"
+      },
+      {
+        "id": 977691,
+        "name": "Building a Mobile Game Without an Engine, a Budget, or a Clue"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/james-cullimore/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "bc1871d2-d716-487f-a90c-c3fab099d9df",
+    "firstName": "James",
+    "lastName": "Gatt",
+    "fullName": "James Gatt",
+    "bio": "James Gatt is a B. Sc. Computer Engineering student at the University of Malta. Being an AOSP enthusiast, James works as an AOSP and a device engineer, founder of PixelBuilds custom ROM distribution.",
+    "tagLine": "Student Developer, AOSP Engineer",
+    "profilePicture": "https://sessionize.com/image/a40f-400o400o1-RvTGsAN1DCGEtjLbTZnGr4.png",
+    "sessions": [
+      {
+        "id": 957812,
+        "name": "How My Android App Learned to Talk to Plants"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://www.twitter.com/BootingPixel",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/james-gatt",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "13bea2ee-945f-45e4-9f65-95f97afadc2d",
+    "firstName": "Jamie",
+    "lastName": "Sanson",
+    "fullName": "Jamie Sanson",
+    "bio": "Jamie is a Google Developer Expert for Android. In his spare time he likes to build things - from apps, to mechanical keyboards, to brewing systems - and photographs anything and everything. Jamie is currently working as a Staff Software Engineer in the Apps Platform team at Marks and Spencer.",
+    "tagLine": "Staff Software Engineer at M&S",
+    "profilePicture": "https://sessionize.com/image/61d1-400o400o1-9WXACN9xJ9po3Wc78RmRN5.jpg",
+    "sessions": [
+      {
+        "id": 1000971,
+        "name": "Exploring App Functions"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/jamiesanson",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jamiesanson/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "91ba91c1-151f-412f-9100-6d9c65b96eeb",
+    "firstName": "Jason",
+    "lastName": "Toms",
+    "fullName": "Jason Toms",
+    "bio": "Jason is an Android developer and Engineering Manager at Stø (BankID BankAxept). He has been making Android apps for 8 years, and has been an engineer for 11. He likes his cats, tv shows, single player story-driven games, and avoiding conversations about hobbies so people don't think he is boring.",
+    "tagLine": "Android dev and Engineering Manager at Stø (BankID BankAxept)",
+    "profilePicture": "https://sessionize.com/image/9bc2-400o400o1-9xJToz262WVBVGDFmB9n5Q.jpg",
+    "sessions": [
+      {
+        "id": 920026,
+        "name": "I don't have any technical debt"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jasonctoms/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "ebbd0ea4-c28b-47de-83fd-479bb1574830",
+    "firstName": "Jay",
+    "lastName": "Abi-Saad",
+    "fullName": "Jay Abi-Saad",
+    "bio": "All about building immersive experiences for glasses and headsets at Google!",
+    "tagLine": "Android XR Software Engineer",
+    "profilePicture": "https://sessionize.com/image/d23c-400o400o1-KP2UQFgpsjq8dj9vo6Vdtb.jpg",
+    "sessions": [
+      {
+        "id": 1000111,
+        "name": "Prepare for Android XR with Quick Wins and Powerful Features"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "18ce6325-d3f4-4478-99d0-5683c4b924c2",
+    "firstName": "Jimmy",
+    "lastName": "Ray",
+    "fullName": "Jimmy Ray",
+    "bio": "Jimmy, a Principal Software Engineer at Autotrader, started developing software around 20 years ago and has led teams to build Android apps for over a decade. He is passionate about frameworks, engines, and APIs, clean code and software craftsmanship, driving personal development and growth and having fun doing it. \r\n\r\nJimmy began speaking in 2016 after a long time of attending events and networking. He's presented to various audiences, from meet-ups to large conference talks. Whatever the talk, expect it to be relaxed, humorous, and informative.",
+    "tagLine": "Principal Android Developer at Autotrader UK",
+    "profilePicture": "https://sessionize.com/image/5a01-400o400o1-MouqB96CzuM222BcwB8Akq.jpg",
+    "sessions": [
+      {
+        "id": 977259,
+        "name": "Views, Compose, Multiplatform - Oh My!"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jimmyrayuk/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "26216a44-df27-473a-8abb-9a82f18b5b37",
+    "firstName": "Jingyu",
+    "lastName": "Shi",
+    "fullName": "Jingyu Shi",
+    "bio": null,
+    "tagLine": "Developer Relations Engineering Manager",
+    "profilePicture": "https://sessionize.com/image/0b9c-400o400o1-9FnddBcurQrAPFp3Y3u2PK.jpg",
+    "sessions": [
+      {
+        "id": 1064832,
+        "name": "#TheAndroidShow - Google Leadership Keynote"
+      },
+      {
+        "id": 1064840,
+        "name": "#TheAndroidShow - Panel Discussion"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jingyusi/s",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "a7d0fcec-49dd-4e65-bcb7-ad3d1901928c",
+    "firstName": "John",
+    "lastName": "Hoford",
+    "fullName": "John Hoford",
+    "bio": "John is a developer on Android working on Android Studio, ConstraintLayout and MotionLayout. He has worked on Android Studio, RenderScript, Vector Drawables, computed shadows and photo editor filters. ",
+    "tagLine": "Android developer at Google",
+    "profilePicture": "https://sessionize.com/image/8dc3-400o400o1-ec-49dd-4e65-bcb7-ad3d1901928c.485a9d64-3913-4421-b715-45adb26574e1.jpg",
+    "sessions": [
+      {
+        "id": 1000103,
+        "name": "Introducing RemoteCompose: break your UI out of the app sandbox."
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "Twitter",
+        "url": "https://twitter.com/johnhoford",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/john-hoford/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "0392772c-28d4-47f6-bd39-47d743fb4a81",
+    "firstName": "John",
+    "lastName": "O'Reilly",
+    "fullName": "John O'Reilly",
+    "bio": "John is a Kotlin and Android Google Developer Expert with over a decade of Android and iOS development experience. He has been actively exploring and advocating for all things Kotlin Multiplatform since 2018.",
+    "tagLine": "Staff Software Engineer @ Kraken Tech (Octopus Energy Group)",
+    "profilePicture": "https://sessionize.com/image/a075-400o400o1-TLqNe69nTw1RTsYoaYJyKz.jpg",
+    "sessions": [
+      {
+        "id": 999716,
+        "name": "Kotlin and Compose Multiplatform patterns for iOS interop"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/joreilly",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/johnoreilly/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "578f244d-fe79-4759-a84f-63dfbefbd06d",
+    "firstName": "Jose",
+    "lastName": "Alcérreca",
+    "fullName": "Jose Alcérreca",
+    "bio": "Jose is a Developer Relations engineer dedicated to boosting developer productivity using AI agents. With over a decade of DevRel experience in testing, Jetpack Compose, and architecture, he's currently focused on empowering Android Studio to act as an expert, Android-native code companion to streamline the app development process.",
+    "tagLine": "Android Developer Relations Engineer at Google",
+    "profilePicture": "https://sessionize.com/image/dcb6-400o400o1-FD1GjJJ88ypgjG2JaFjbR.jpg",
+    "sessions": [
+      {
+        "id": 1001179,
+        "name": "What's new in Android Studio's AI Agent"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/ppvi",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jose-alc%C3%A9rreca-01490bb/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "74540a1d-9eac-40f5-b141-ee295986c289",
+    "firstName": "Joshua",
+    "lastName": "Hughes",
+    "fullName": "Joshua Hughes",
+    "bio": "London based Android Engineer working on native applications",
+    "tagLine": "Senior Android Engineer - Nutmeg Investments",
+    "profilePicture": "https://sessionize.com/image/adb2-400o400o1-MWk17EZpt1is3FwTW63pdy.jpg",
+    "sessions": [
+      {
+        "id": 994054,
+        "name": "White-Labelling Your Compose and XML UI with Design Tokens: A Real-World Case Study"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "462e6b97-01f9-44b1-864c-9d85bedf911b",
+    "firstName": "Julien",
+    "lastName": "Salvi",
+    "fullName": "Julien Salvi",
+    "bio": "Into the Android world for more than 10 years, I experienced California the startup way of life before coming back to France. I am currently Lead Android Engineer at Aircall where we are building the best phone system for modern businesses. Alongside Android, I have a great interest in backend development with Kotlin and AR/VR technology. In 2021, I became an Android GDE to continue my journey to always share and learn with the Android community.\r\nIn my spare time, I am a world traveler and a beer lover always looking for the best IPAs!",
+    "tagLine": "Lead Android Engineer @ Aircall",
+    "profilePicture": "https://sessionize.com/image/c8ba-400o400o1-4NcyaNMS4awH1Zr87u5Gve.png",
+    "sessions": [
+      {
+        "id": 1037118,
+        "name": "Let's talk Android XR 🕶️ "
+      },
+      {
+        "id": 982432,
+        "name": "So I tried to port my app to Android XR 🕶️"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/JulienSalvi",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/salvijulien/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "c6a04ec9-409d-4fb4-b6f2-b7e320877144",
+    "firstName": "Kevin",
+    "lastName": "Tang",
+    "fullName": "Kevin Tang",
+    "bio": "Kevin is the Co-founder of Firebender, the most powerful coding agent for Android Engineers.\r\n\r\nHe loves building and tinkering, and has experience ranging from large scale distributed systems to creating mobile apps and games. In his free time, Kevin loves to play basketball and chess with his friends.",
+    "tagLine": "Co-founder of Firebender",
+    "profilePicture": "https://sessionize.com/image/67df-400o400o1-7YYL7KXys5kgyoXbd6bGT1.jpg",
+    "sessions": [
+      {
+        "id": 1024925,
+        "name": "Multi-coding agent workflows"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/kevo1ution",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://linkedin.com/in/distributed",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "3d50ac7d-a567-4d9f-ac9a-7ca7be658b5e",
+    "firstName": "Kuan-Ying",
+    "lastName": "Chou",
+    "fullName": "Kuan-Ying Chou",
+    "bio": "Kuan's from the Android Toolkit team and has worked on a couple libraries like Hilt/Dagger, XProcessing, SavedState, and NavigationEvent. Before joining Google, he used to develop apps for Booking.com, Synology, and a couple startups.",
+    "tagLine": "Software Engineer at Google",
+    "profilePicture": "https://sessionize.com/image/b357-400o400o1-9TY9Gz8FXeHk58xMhCrEfD.jpg",
+    "sessions": [
+      {
+        "id": 1001591,
+        "name": "From Parcelable to @Serializable"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "f9805257-740d-4827-9cc3-412d4e6e40a5",
+    "firstName": "Louis",
+    "lastName": "Jacomet",
+    "fullName": "Louis Jacomet",
+    "bio": "Louis Jacomet has been perfecting his knowledge of Java for more than 20 years. Always a developer at heart, his role evolved over the last years to include technical team leading, coaching and some management. In addition to the bits and bytes, Louis is interested in people management skills mandatory to create a productive project team. To complete the buzzword bingo, Louis is interested in agile practices for the visibility, communication and result orientation it promotes. After working remotely from Belgium for Terracotta, with a focus on Ehcache, Louis is now part of the Gradle build tool team.",
+    "tagLine": "Gradle Build Tool Engineer",
+    "profilePicture": "https://sessionize.com/image/af9e-400o400o1-R24mJouT71Ue99TYhiB1ww.jpg",
+    "sessions": [
+      {
+        "id": 999330,
+        "name": "Build times breaking your flow? Learn how to make them fast!"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/ljacomet",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/ljacomet",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "20d1e1e0-60d3-4b0f-8f82-07e96be00b91",
+    "firstName": "Marcin",
+    "lastName": "Moskała",
+    "fullName": "Marcin Moskała",
+    "bio": "Marcin Moskała is a Kotlin Google Developer Expert and official JetBrains training partner. A hands-on developer at heart, he turns complex language features into clear mental models that teams can apply on their very next pull request. Marcin is the author of Kotlin Essentials, Functional Kotlin, Kotlin Coroutines: Deep Dive, Effective Kotlin: Best Practices, Advanced Kotlin, and, in Polish, JavaScript od podstaw and Python od podstaw, as well as Android Development with Kotlin. He also runs the largest Medium publication devoted to Kotlin and speaks regularly at conferences such as Droidcon and Kotlin Conf, where his sessions are praised for their clarity and real-world relevance.",
+    "tagLine": "Consultant, contractor, trainer, author of six books about Kotlin",
+    "profilePicture": "https://sessionize.com/image/de37-400o400o1-46B4QvCdv9YLrHDHMV4gFx.png",
+    "sessions": [
+      {
+        "id": 1051829,
+        "name": "Structured Concurrency: The paradigm shift that changes modern development"
+      },
+      {
+        "id": 943423,
+        "name": "Understanding Compose modifiers and how their order effects UI"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/marcinmoskala",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/marcin-moskala/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "3d4b5098-0829-4b34-b0bf-122ab126fdae",
+    "firstName": "Maria",
+    "lastName": "Neumayer",
+    "fullName": "Maria Neumayer",
+    "bio": "Maria Neumayer is a Senior Staff Software Engineer currently working at Monzo. She’s been working as an engineer since 2010, with a focus on Android. She's an Austrian living in London, previously worked at various small to medium sized companies including Skyscanner, Deliveroo, Citymapper and Path.",
+    "tagLine": "Senior Staff Software Engineer at Monzo",
+    "profilePicture": "https://sessionize.com/image/d345-400o400o1-3wPpJqnGuqemU7jynSggGb.jpg",
+    "sessions": [
+      {
+        "id": 1055728,
+        "name": "Building a Better Developer Experience"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "Twitter",
+        "url": "http://twitter.com/marianeum",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/marianeumayer/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "813824de-f92c-4df4-ad4b-b594ae079a52",
+    "firstName": "Marie",
+    "lastName": "Benoit",
+    "fullName": "Marie Benoit",
+    "bio": "Former modern literature teacher, I chose to retrain in mobile development, specializing in Android and iOS. After an apprenticeship at Hellowork, I now develop applications in Kotlin and Swift, with a strong focus on user experience and digital accessibility.\r\n\r\nRaised awareness of comprehension and inclusivity issues through my teaching experience, I explore ways to make mobile interfaces more accessible, intuitive, and inclusive, particularly for people with cognitive disabilities.",
+    "tagLine": "Mobile Engineer Apprentice - Delta Dore / Accessibility Consulting",
+    "profilePicture": "https://sessionize.com/image/99d1-400o400o1-nGrAKcYYoYSXrxgYHwwtFv.jpg",
+    "sessions": [
+      {
+        "id": 1000997,
+        "name": "UX & Cognitive Accessibility: Making User Experiences Truly Simple"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/marie-benoit-07889186/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "fc80cf34-563e-4cd4-a04d-23d1191a7812",
+    "firstName": "Mario",
+    "lastName": "Bodemann",
+    "fullName": "Mario Bodemann",
+    "bio": "I turn tech topics into digestible content. I try to keep them a blend of information and entertainment. In my daily work I look at current developments in the security space, build Android sample code and am happy to work on feedback we are receiving from users. Please feel free to approach me about security, programming, Passkeys and Yubico. I also love to talk about community building at my GDG Berlin Android.\r\n",
+    "tagLine": "Android Developer Advocate at Yubico",
+    "profilePicture": "https://sessionize.com/image/19d0-400o400o1-XyC5PewUba89TxydMuAtZT.jpg",
+    "sessions": [
+      {
+        "id": 1001087,
+        "name": "Passkeys on Android"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/mariobodemann/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "3c56d00b-5b6f-4439-9d19-bddd5386c33f",
+    "firstName": "Mark",
+    "lastName": "Tootal",
+    "fullName": "Mark Tootal",
+    "bio": "Engineering, managing and leading in mobile engineering. ",
+    "tagLine": "Mobile Engineering Manager",
+    "profilePicture": "https://sessionize.com/image/6f87-400o400o1-K8sExq2s4ttauJ1gQgWwJv.jpg",
+    "sessions": [
+      {
+        "id": 1055526,
+        "name": "Leadership vs. Management: Strategies to Help You Lead Effectively"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/marktootal/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "1916ae1c-96d7-480f-9eed-bf5dce444441",
+    "firstName": "Márton",
+    "lastName": "Braun",
+    "fullName": "Márton Braun",
+    "bio": "Márton is a Kotlin Developer Advocate at JetBrains, working on making Kotlin Multiplatform awesome. Passionate about education, he's a guest lecturer at the Budapest University of Technology and Economics.\r\n\r\nHe’s been contributing to the community through writing, speaking, and open source libraries since his university days. He is a Google Developer Expert for Android, and a co-organizer of Android Budapest.",
+    "tagLine": "Developer Advocate at JetBrains",
+    "profilePicture": "https://sessionize.com/image/e76e-400o400o1-48Xecw4YZ8eXv2jhaMBiqP.png",
+    "sessions": [
+      {
+        "id": 973975,
+        "name": "Blazing Fast UI Development with Compose Hot Reload"
+      },
+      {
+        "id": 976652,
+        "name": "Kotlin by JetBrains, present and future"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/zsmb13",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/zsmb13/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "65ff5c23-e89e-494f-9460-3282ff4ab4eb",
+    "firstName": "Matthew",
+    "lastName": "McCullough",
+    "fullName": "Matthew McCullough",
+    "bio": "As the senior product leader for Android developer experience, my focus is on shaping the future of mobile development for millions of developers worldwide. My teams define the product strategy and roadmap for core tools like Android Studio, key programming languages, and AI integration to empower a global ecosystem of builders.",
+    "tagLine": "VP of Product, Android Developer",
+    "profilePicture": "https://sessionize.com/image/77e0-400o400o1-NFs1Wz86sMGfLGkSDHu3zJ.png",
+    "sessions": [
+      {
+        "id": 1064832,
+        "name": "#TheAndroidShow - Google Leadership Keynote"
+      },
+      {
+        "id": 1064840,
+        "name": "#TheAndroidShow - Panel Discussion"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/matthewjmmccullough/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "ab6ff89a-8cb8-4c37-ac79-4dbd49b114d8",
+    "firstName": "Mayuri",
+    "lastName": "Khinvasara Khabya",
+    "fullName": "Mayuri Khinvasara Khabya",
+    "bio": "Currently Android Devrel at Google. Mayuri bring 10+ years of Android apps experience and guides developers build better , and innovative apps on Android",
+    "tagLine": "Developer Relations Engineer @Google",
+    "profilePicture": "https://sessionize.com/image/143a-400o400o1-Nsizk7n6QRu3WcQsck3pJs.jpg",
+    "sessions": [
+      {
+        "id": 1000807,
+        "name": "Crafting delightful Camera & Media experiences"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/mayuri_k",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/mayurikhinvasara/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "07f5b9c9-414e-4e4c-b7e4-80b2deb450a1",
+    "firstName": "Meghan",
+    "lastName": "Mehta",
+    "fullName": "Meghan Mehta",
+    "bio": "Meghan Mehta is an Android Developer Advocate at Google. She is passionate about mobile development and before Google worked on apps at Disney, Foursquare and Yelp. Outside of work she sings musical theater and swing dances. Follow her on Twitter and Instagram @adressyengineer.",
+    "tagLine": "Android Developer Advocate",
+    "profilePicture": "https://sessionize.com/image/731e-400o400o1-5bb8a1c6-da2d-4090-b84f-9f505e0b5d3f.jpg",
+    "sessions": [
+      {
+        "id": 1036230,
+        "name": "Mastering Text Input in Compose"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/adressyengineer",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "http://www.linkedin.com/in/meghankmehta",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "ef41fadb-80bb-4aba-ae38-709f802f41c9",
+    "firstName": "Miguel",
+    "lastName": "Valdes Faura",
+    "fullName": "Miguel Valdes Faura",
+    "bio": "Currently leading product marketing and strategy at Kotzilla, the company behind the Koin framework. Kotzilla offers a performance monitoring platform to allow Kotlin developers using Koin to monitor app behavior in real time, accelerate issue resolution, and minimize production downtime.\r\n\r\nPreviously, I was the co-founder and CEO of Bonitasoft, a global provider of open-source Business Process Management (BPM) solutions. I led the company from early-stage growth to global adoption across 75+ countries.\r\n\r\nI'm a regular speaker at international conferences such as O’Reilly, Global Expansion Summit, and Web Summit, and my work has been featured in major outlets including Forbes, CNN, and Mashable",
+    "tagLine": "Head of product marketing and strategy",
+    "profilePicture": "https://sessionize.com/image/4c92-400o400o1-Dd6CR1aaXLSqjJjhQHvXh.png",
+    "sessions": [
+      {
+        "id": 1051795,
+        "name": "Performance Killers Exposed: Live App Architecture Debugging with Kotzilla & Koin"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/miguelvaldes",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/miguel-valdes-faura/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "d7e7d278-a645-42c5-b337-c793a5b5bd79",
+    "firstName": "Mikhail",
+    "lastName": "Dudarev",
+    "fullName": "Mikhail Dudarev",
+    "bio": "Mikhail Dudarev is the CTO and co-founder of Licel. He has more than 26 years experience in building and scaling cutting edge tech solutions.\r\nAfter starting out as a student working on aeronautical control systems, he moved into the banking industry to design cryptographic hardware and software used for mobile payments, eventually becoming an architect of mobile banking solutions.\r\nMikhail’s expertise in Java, cryptography, and smart card technologies provided the foundations for Licel’s first product, jCardSim, and later the creation of Stringer Java Obfuscator, DexProtector and the Licel vTEE.",
+    "tagLine": "CTO of Licel",
+    "profilePicture": "https://sessionize.com/image/de88-400o400o1-HQRByWcdDXsYpbaunZQTp3.png",
+    "sessions": [
+      {
+        "id": 984050,
+        "name": "How to Not Lose Your Identity in 2035"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/MikhailDudarev",
+        "linkType": "Twitter"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "ce6a5b8f-94dd-44f6-83a8-3ef201ff9ea3",
+    "firstName": "Moataz",
+    "lastName": "Soliman",
+    "fullName": "Moataz Soliman",
+    "bio": "Since 2016, Moataz Soliman has been leading the future development and innovation of Instabug as Chief Technology Officer and Co-Founder. His roots as a mobile app developer have given him the innate tools to understand the pains of developing mobile apps and the needs that developers have.",
+    "tagLine": "CTO and Co-Founder at Instabug",
+    "profilePicture": "https://sessionize.com/image/8ae8-400o400o1-SyRKWpRL7gEzEadwvLEjro.jpg",
+    "sessions": [
+      {
+        "id": 1032625,
+        "name": "Mobile-First Setup for AI Coding"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "4771c089-2818-41ee-8496-882938e84984",
+    "firstName": "Mustafa",
+    "lastName": "Khaled",
+    "fullName": "Mustafa Khaled",
+    "bio": "I’m experienced Android developer with over 7 years of industry expertise. With a strong passion for mobile app development, I honed their skills to create innovative and user-friendly applications with millions of downloads.\r\nBesides developing Android applications. I like to guide and mentor juniors and starters developer. As a mentor at MentorCruise, I actively contribute to the growth and development of aspiring developers, sharing my knowledge and insights.\r\n\r\n\r\nCurrently, I’m an integral part of the dynamic team at REWE International AG, situated in Vienna, Austria. In this role, I contribute to the development of cutting-edge Android applications, backend development, focusing on enhancing the customer experience and optimizing business operations. Their commitment to staying updated with the latest industry trends and technologies ensures that they deliver robust and scalable solutions.\r\nDuring my career, I  had the opportunity to work at different companies, for example Vodafone, a leading telecommunications company. Not to mention working in banking sectors and Cryptocurrency industry. \r\n\r\n",
+    "tagLine": "Senior Android Developer at REWE International",
+    "profilePicture": "https://sessionize.com/image/c667-400o400o1-VXqrkfQtroPfG8en19AJjL.jpg",
+    "sessions": [
+      {
+        "id": 1037095,
+        "name": "How AI is Reshaping Android Development?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/mus_khaled",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/mustafa-khaled/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "aed3cc0a-9784-4bda-96fc-b083e75adba7",
+    "firstName": "Naveen",
+    "lastName": "Nazimudeen",
+    "fullName": "Naveen Nazimudeen",
+    "bio": "Naveen is a Solutions Architect at Bitrise.io. He has expertise in building mobile apps, and delivering projects; ran a startup and has worked at Salesforce. At Bitrise he focuses on fine tuning CI/CD pipelines for teams to maximize developer productivity. ",
+    "tagLine": "Solution Architect @ Bitrise.io",
+    "profilePicture": "https://sessionize.com/image/202c-400o400o1-P7iSBALadTpao3UJDBkyYW.jpg",
+    "sessions": [
+      {
+        "id": 1018981,
+        "name": "Maximize CI/CD efficiency using AI and a vertically integrated stack"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/naveennazimudeen",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "89694c9d-5de0-4f39-a50a-ed48d6eb56ca",
+    "firstName": "Nelson",
+    "lastName": "Osacky",
+    "fullName": "Nelson Osacky",
+    "bio": "Former Gradle/Soundcloud/Square. Based in Berlin.",
+    "tagLine": "Software Engineer at Sentry",
+    "profilePicture": "https://sessionize.com/image/768d-400o400o1-LwWQapfqBG4M3xK56t7wUK.jpg",
+    "sessions": [
+      {
+        "id": 976018,
+        "name": "You are the main thread: Multiplying your productivity with agents"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/nellyspageli",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/nosacky",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "85c86751-b145-4137-828b-647590a7f30f",
+    "firstName": "Niall",
+    "lastName": "Scott",
+    "fullName": "Niall Scott",
+    "bio": "Niall is a long-tenured Android developer, working with Android since 2009 when Android 1.5 Cupcake was the latest tasty treat.\r\n\r\nFor most of this time he has been working on many Android apps and SDKs. But more recently, Niall has been working within the world of Android Automotive. After getting his hands dirty working on Android platform internals, he is now transitioning to be an Android Open Source Project (AOSP) engineer, while still being involved in app development.",
+    "tagLine": "Contractor senior Android engineer",
+    "profilePicture": "https://sessionize.com/image/fe2c-400o400o1-NUnfEfPGGdvHmTYq1zYM6k.png",
+    "sessions": [
+      {
+        "id": 1001311,
+        "name": "Dual booting for testing and curiosity with Dynamic System Updates"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/niallgscott/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "ed1e4545-4547-4697-9515-28f4174f09dd",
+    "firstName": "Nicolas",
+    "lastName": "Roard",
+    "fullName": "Nicolas Roard",
+    "bio": "Nicolas works on the Android Toolkit team at Google. He previously worked on the Android Design tools, ConstraintLayout & MotionLayout, Photo Editor, Browser.",
+    "tagLine": "Android Toolkit at Google",
+    "profilePicture": "https://sessionize.com/image/f6d0-400o400o1-PTkwkcRcZknATyzqitMfJX.jpg",
+    "sessions": [
+      {
+        "id": 1000103,
+        "name": "Introducing RemoteCompose: break your UI out of the app sandbox."
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/camaelon",
+        "linkType": "Twitter"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "c138eb85-177a-4dcc-a0cb-bfe4665f5146",
+    "firstName": "Nikheel Vishwas",
+    "lastName": "Savant",
+    "fullName": "Nikheel Vishwas Savant",
+    "bio": "Nikheel V Savant is a Bluetooth, Wi-Fi and Automotive Systems Software Engineer with 10+ years of experience building connected devices from the OS up. He’s worked on everything from low-level firmware to high-level Android frameworks—most recently bringing smartglasses to life at Meta. Nikheel holds a Master’s in Embedded Systems from the University of Pennsylvania and loves diving deep into the weird, undocumented corners of Bluetooth. When he’s not decoding HCI logs, he’s helping developers make sense of the madness that is wireless on Android.",
+    "tagLine": "Software Engineer at Meta",
+    "profilePicture": "https://sessionize.com/image/c8b0-400o400o1-3SdTVT3fthfxwfch9Zkjtm.jpg",
+    "sessions": [
+      {
+        "id": 944850,
+        "name": "Wearables and Wireless: Bluetooth Internals for the Brave"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/nikheel-savant/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "dfef5b2f-85da-493f-9204-be994f74614a",
+    "firstName": "Patrick",
+    "lastName": "Brochado",
+    "fullName": "Patrick Brochado",
+    "bio": "Patrick is a software engineer who started in the aviation industry before turning to eco-friendly mobility",
+    "tagLine": "Senior Android Engineer @ BlaBlaCar",
+    "profilePicture": "https://sessionize.com/image/2959-400o400o1-XV8FvRQxeL83fcyiyGQp3G.png",
+    "sessions": [
+      {
+        "id": 1001585,
+        "name": "A pragmatic approach to WebViews: fast-tracking features in mobile apps"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/pbrochado/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "b1c1c883-42bc-49fa-873a-01ccad80910e",
+    "firstName": "Patrick",
+    "lastName": "Fuentes",
+    "fullName": "Patrick Fuentes",
+    "bio": "Patrick’s been building Android apps since 2012, and now he works on the Android XR Developer Relations team at Google. He's thrilled about the new possibilities for developers in XR and helping the Android community build incredible experiences for the platform. Outside of work, he's probably on his bike, on a hike, or looking for his next delicious meal.",
+    "tagLine": "Android XR Developer Relations Engineer",
+    "profilePicture": "https://sessionize.com/image/c3f7-400o400o1-YnKy18LmSrK8vE8pWfHGEW.jpg",
+    "sessions": [
+      {
+        "id": 1000111,
+        "name": "Prepare for Android XR with Quick Wins and Powerful Features"
+      },
+      {
+        "id": 1064840,
+        "name": "#TheAndroidShow - Panel Discussion"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "09c83bd2-0403-4baf-b7d5-5df95597a406",
+    "firstName": "Peng",
+    "lastName": "Jiang",
+    "fullName": "Peng Jiang",
+    "bio": "Experienced Software Engineer mostly focus on the Mobile platform (especially Android)",
+    "tagLine": "Software Engineer @ Meta",
+    "profilePicture": "https://sessionize.com/image/2b91-400o400o1-feiBNZnrgknepS2JnsXnYb.jpg",
+    "sessions": [
+      {
+        "id": 997329,
+        "name": "Compose at Scale: Stop Unnecessary Recomposition"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://uk.linkedin.com/in/pengj1",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "270e9993-0b3c-486a-bd87-f4f3d8682282",
+    "firstName": "Perttu",
+    "lastName": "Lähteenlahti",
+    "fullName": "Perttu Lähteenlahti",
+    "bio": "Perttu Lähteenlahti is a Developer Advocate at RevenueCat, helping mobile developers monetize their apps through in-app subscriptions and purchases. ",
+    "tagLine": "Senior Developer Advocate @ RevenueCat",
+    "profilePicture": "https://sessionize.com/image/9f5d-400o400o1-HTCAkpEG2v2t8eDd9FvfSf.jpg",
+    "sessions": [
+      {
+        "id": 1001120,
+        "name": "Monetize your Android app the right way"
+      },
+      {
+        "id": 1050877,
+        "name": "From Hobby to Income: Unlocking App Monetisation"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/plahteenlahti",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://linkedin.com/in/plahteenlahti",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "8bbc2b73-aa19-45d3-a3b4-086241bf37ab",
+    "firstName": "Qifan",
+    "lastName": "Zhang",
+    "fullName": "Qifan Zhang",
+    "bio": "Qifan Zhang is an Android engineer at TikTok, where he focuses on building scalable, high-performance content creation experiences. With experience working on complex legacy codebases, Qifan has applied Jetpack Compose extensively in large-scale production projects. He is passionate about developer experience, migration strategy, and crafting smooth user interfaces at scale.",
+    "tagLine": "Android Developer  @ TikTok",
+    "profilePicture": "https://sessionize.com/image/d1c4-400o400o1-G4hJTHawxoAipm4nQmjcQK.jpg",
+    "sessions": [
+      {
+        "id": 1000854,
+        "name": "From Debugging to Real-World Tuning: A Practical Guide to Compose Performance"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "1c9d2908-2fe0-4785-8e6f-148a2234ad9e",
+    "firstName": "R. Lee",
+    "lastName": "Creasy",
+    "fullName": "R. Lee Creasy",
+    "bio": "Lee is a Principal Android Engineer at Comcast and is the lead developer for their Design Infrastructure ecosystem. With a background in design & curriculum development and over 10 years in android development, he blends disciplines to help work with designers to build out accessible components to the Xfinity app's feature teams. In his spare time, he brews beer or plays banjo.",
+    "tagLine": "Principal Engineer at Comcast",
+    "profilePicture": "https://sessionize.com/image/ecf5-400o400o1-ea4b9fa1-2e1b-4941-8a91-932b1ed5a711.jpg",
+    "sessions": [
+      {
+        "id": 977149,
+        "name": "Caution! App Work Ahead! Architecture Design for Design Libraries"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/r-lee-creasy/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "9caa9624-350a-4e69-8ac4-88db14bdb5bf",
+    "firstName": "Rahul",
+    "lastName": "Ravikumar",
+    "fullName": "Rahul Ravikumar",
+    "bio": "Software Engineer on the Android Toolkit team. ",
+    "tagLine": "Software Engineer at Google",
+    "profilePicture": "https://sessionize.com/image/ef9a-400o400o1-019901dd-fc75-4fef-a9b7-cece6452c414.jpg",
+    "sessions": [
+      {
+        "id": 987955,
+        "name": "A Busy Android App Developers' Guide to Perfetto"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/tikurahul",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/rahulrav/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "6e788385-782f-4246-af99-a85179eea7db",
+    "firstName": "Rebecca",
+    "lastName": "Gutteridge",
+    "fullName": "Rebecca Gutteridge",
+    "bio": null,
+    "tagLine": "Staff Developer Relations Engineer @ Google, Android",
+    "profilePicture": "https://sessionize.com/image/7583-400o400o1-UnAcGpHQp1NsjfZtutV4gF.jpg",
+    "sessions": [
+      {
+        "id": 1064840,
+        "name": "#TheAndroidShow - Panel Discussion"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "b173aed0-aa05-4605-aabf-f7c50f79e437",
+    "firstName": "Remco",
+    "lastName": "Mokveld",
+    "fullName": "Remco Mokveld",
+    "bio": "Remco is a Software Engineer with over 14 years of Android experience. His main focus is on architecture and at clients of DNA.inc he has mostly been active on platform teams to support large engineering teams in writing modern and idiomatic Android applications.",
+    "tagLine": "Android @ DNA.inc",
+    "profilePicture": "https://sessionize.com/image/62c5-400o400o1-KopmhRZBkVVJSDxusADEWk.jpg",
+    "sessions": [
+      {
+        "id": 1001444,
+        "name": "Custom Coroutine Contexts:  Seamless TestDispatcher injection"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/remmies",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/remco-mokveld-8b153965/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "4674e36f-50f8-4ffb-a486-679d730c759e",
+    "firstName": "Renaud",
+    "lastName": "Mathieu",
+    "fullName": "Renaud Mathieu",
+    "bio": "Organizer GDG Paris Android.",
+    "tagLine": "Freelance Android",
+    "profilePicture": "https://sessionize.com/image/f3b9-400o400o1-2952bcff-8886-47d8-911d-b70321f9b768.jpg",
+    "sessions": [
+      {
+        "id": 1037140,
+        "name": "Common pitfalls in engineering teams and how to avoid them"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/renaud_mathieu",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/renaudmathieu1/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "e2ad2515-5292-4deb-8ac6-6c7ea5be1543",
+    "firstName": "Rob",
+    "lastName": "Orgiu",
+    "fullName": "Rob Orgiu",
+    "bio": "Roberto è uno sviluppatore Android che viaggia molto. Gli piace scattare fotografie e visitare posti nuovi.",
+    "tagLine": "Developer Relations Engineer @ Google",
+    "profilePicture": "https://sessionize.com/image/e3a5-400o400o1-Xng3TgUHQGPahwUV2Am3SX.jpg",
+    "sessions": [
+      {
+        "id": 997968,
+        "name": "Building Androidify: an AI-powered Android experience"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "193f4eb2-cd1d-4c1e-a44f-e7a00016fe3b",
+    "firstName": "Romain",
+    "lastName": "Piel",
+    "fullName": "Romain Piel",
+    "bio": "Over the past 14 years, Romain has focussed on Android development, contributing to exciting apps like Deliveroo, Yammer, Swile, Blablacar, and Songkick. Today, he works as an Android full-stack engineer and tech lead for Monzo for Under 16s. When he is not being picky while reviewing pull requests, he is passionate about home automation, gardening, running and reading.",
+    "tagLine": "Android Developer @ Monzo",
+    "profilePicture": "https://sessionize.com/image/8f1b-400o400o1-38fc8720-be30-4ae1-89c0-5b166a59667c.jpg",
+    "sessions": [
+      {
+        "id": 967511,
+        "name": "Hello from the other side: effective collaboration with backend engineers"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/romainpiel/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "c155595d-8ca4-4075-8a0d-5129937df360",
+    "firstName": "Roman",
+    "lastName": "Kamyshnikov",
+    "fullName": "Roman Kamyshnikov",
+    "bio": "A seasoned Senior Android Engineer. Beyond his hands-on work, Roman is also an active mentor and speaker at Android Academy Global, as well as a published author on ProAndroidDev and Droidcon.",
+    "tagLine": "Senior Android Engineer at Marshmallow",
+    "profilePicture": "https://sessionize.com/image/789f-400o400o1-WFn7eLPzbVs1NP2LpcBfom.jpg",
+    "sessions": [
+      {
+        "id": 1000064,
+        "name": "Building an IDE plugin for clean code generation"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/roman-kam",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "612a7b54-83ad-4533-8bf9-80e7f264f13d",
+    "firstName": "Ruben",
+    "lastName": "Pieters",
+    "fullName": "Ruben Pieters",
+    "bio": "Ruben's main interests lie in programming language design and compilers. He has a PhD in the field of domain-specific languages in functional programming. Currently he is part of the DexGuard team at Guardsquare. DexGuard is a dex recompiler aimed at providing resilience against reverse engineering for Android applications.",
+    "tagLine": "Compiler Engineer",
+    "profilePicture": "https://sessionize.com/image/3283-400o400o1-EirMARxFuBH37GJC5zmVY.jpg",
+    "sessions": [
+      {
+        "id": 999850,
+        "name": "Boosting your debugging skills by understanding the Kotlin to Dalvik bytecode translation"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/ruben-pieters-a305b0160/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "e7846720-961b-4968-9392-03b0b3a8bdb6",
+    "firstName": "Rui",
+    "lastName": "He",
+    "fullName": "Rui He",
+    "bio": "Develop Android mobile App at TikTok, specializing in high-performance mobile app development and user experience optimization.",
+    "tagLine": "Software Engineer @ TikTok Social",
+    "profilePicture": "https://sessionize.com/image/4e02-400o400o1-71jw1FX4FUrQCDhVKGVgBC.jpg",
+    "sessions": [
+      {
+        "id": 1000894,
+        "name": "From ImageView to Compose: Architecting Image Loading the Compose Way"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/rui-he-dev/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "bc3555d4-3d02-4c6b-b4ce-76adaa2a7723",
+    "firstName": "Stelios",
+    "lastName": "Frantzeskakis",
+    "fullName": "Stelios Frantzeskakis",
+    "bio": "Stelios is a Staff Engineer at Perry Street Software, publisher of the LGBTQ+ dating apps SCRUFF and Jack’d, serving a community of over 40 million members worldwide.\r\n\r\nHe has been leading and developing Android apps for more than 10 years, ever since the days of Android Gingerbread. He's passionate about Test-Driven Development, Behavior-Driven Development, Extreme Programming, Domain-Driven Design, and Clean Architecture.\r\n\r\nHe enjoys speaking at technical conferences and writing about architecture, testing, and developer experience.",
+    "tagLine": "Staff Engineer @ Perry Street Software",
+    "profilePicture": "https://sessionize.com/image/2cb2-400o400o1-EAa7An5xtxc4vMWGAJrREe.jpg",
+    "sessions": [
+      {
+        "id": 1037152,
+        "name": "Building a Strong Engineering Culture"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/SteliosFran",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/steliosfran",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "5894d10e-5d11-4860-8ed9-12a98ce51e0a",
+    "firstName": "Steve",
+    "lastName": "Penna",
+    "fullName": "Steve Penna",
+    "bio": "Steve has been working on Android since 2014, leading teams at Pebble, Square (Connected Devices team) and Memfault (AOSP observability SDK). He prefers the bits of software which interact with hardware, likes debugging complex problems (which bluetooth keeps on giving), and loves working on things that he uses. He joined Core Devices this year to work on Pebble smartwatches again.",
+    "tagLine": "Building the mobile apps for Pebble watches at Core Devices",
+    "profilePicture": "https://sessionize.com/image/6ccb-400o400o1-7s8GVXBRrPHuextKHMEujG.jpg",
+    "sessions": [
+      {
+        "id": 1000545,
+        "name": "Rebuilding Pebble: What a Difference a Decade Makes"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/stevepenna/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "0cae9976-aa54-412b-b7ad-b7578a25f549",
+    "firstName": "Stuart",
+    "lastName": "Hubbard",
+    "fullName": "Stuart Hubbard",
+    "bio": "Stuart Hubbard is the Senior Director of AI & Advanced Development at Zebra Technologies, with over a decade of experience in AI, machine learning, computer vision, and generative AI. Renowned for transforming cutting-edge technologies into scalable, real-world solutions, Stuart specializes in leveraging cloud, IoT, and edge computing to commercialize AI and drive innovation. A dynamic leader, he excels in building high-performing global teams, fostering responsible AI practices, and aligning technology strategies with business goals. As a thought leader and frequent speaker, Stuart is passionate about advancing AI’s transformative potential to enhance productivity and augment frontline workers.",
+    "tagLine": "Senior Director Artificial Intelligence and Advanced Development at Zebra Technologies",
+    "profilePicture": "https://sessionize.com/image/6f94-400o400o1-VksWdutUTAEcWAUHa5y515.jpg",
+    "sessions": [
+      {
+        "id": 1000463,
+        "name": "Edge AI for the Frontline: Driving Agentic Workflows and Productivity"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/stueyhubbard/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "b18a2e1f-3904-48e8-b0bb-45b3942ebc69",
+    "firstName": "Thomas",
+    "lastName": "Künneth",
+    "fullName": "Thomas Künneth",
+    "bio": "Thomas fell in love with Android in 2009. He has been constantly contributing to the community since then. Thomas loves writing books (four titles, 15 editions) and articles. He enjoys speaking at conferences and meetups. Thomas' first encounter with programming was in the era of home computers during the early 1980s. Later came C, Perl and a few more. During the 90s he wrote a bunch of programs for the Atari ST series. The first decade of Thomas' professional career centered around Java Enterprise. Today it’s all things Android and Kotlin.",
+    "tagLine": "Senior Android Developer @snappmobile_io",
+    "profilePicture": "https://sessionize.com/image/6833-400o400o1-XnzKp9ZD3bUWUGVhTAUdti.png",
+    "sessions": [
+      {
+        "id": 1037093,
+        "name": "Vibe or hype - can AI build your dream app?"
+      },
+      {
+        "id": 961525,
+        "name": "Key to success - understanding keyboard shortcuts in Jetpack Compose"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/tkuenneth/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "ca887d91-53e4-4d13-8e94-fbd235e958e0",
+    "firstName": "Valera",
+    "lastName": "Zakharov",
+    "fullName": "Valera Zakharov",
+    "bio": "Valera is an Android engineer at Slack. He was the founding member of the mobile developer experience team. Prior to Slack, he led the development of Espresso at Google and contributed to scalable test infrastructure for Android. He is passionate about building (and presenting about!) infrastructure that makes the lives of end-users and developers more pleasant and productive.",
+    "tagLine": "Tech lead at Slack",
+    "profilePicture": "https://sessionize.com/image/72c4-400o400o1-f64bf5a5-7cff-4e95-b715-88bb530ff294.jpg",
+    "sessions": [
+      {
+        "id": 976641,
+        "name": "Bazel on Android: The Good, The Bad and The Ugly"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/valera_zakharov",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/vzakharov",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "c153d028-b5a3-4ee6-8b87-c02f88a4ede0",
+    "firstName": "Vladimir",
+    "lastName": "Jovanović",
+    "fullName": "Vladimir Jovanović",
+    "bio": "Vladimir Jovanović is a passionate Android developer and a Pluralsight author. Since Android 2.2, he has been helping companies have clean and stable Android applications. He currently lives in Berlin and is an active member of the Android community. ",
+    "tagLine": "Android Engineer at Grammarly",
+    "profilePicture": "https://sessionize.com/image/1194-400o400o1-RHA8QYyfb3etGocfmUbMr7.jpg",
+    "sessions": [
+      {
+        "id": 918046,
+        "name": "How a Single ß Can Break Everything"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/VladimirWrites",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/vladimir-j/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "bf58d77f-fad3-49b7-a6b3-82b5f46e5549",
+    "firstName": "Xavier F.",
+    "lastName": "Gouchet",
+    "fullName": "Xavier F. Gouchet",
+    "bio": "Xavier F. Gouchet is a Staff Engineer at Datadog, experienced public speaker, and proud father. Passionate about open source, testing and architecture, he has been dabbling in Android since the Cupcake days and has been working as a professional Android engineer since 2012. \r\n",
+    "tagLine": "Staff Engineer at Datadog",
+    "profilePicture": "https://sessionize.com/image/b401-400o400o1-QAu8JGnHtkgN8DTzdUkuHD.jpeg",
+    "sessions": [
+      {
+        "id": 1050883,
+        "name": "Refactoring in the Real World: Navigating Technical Debt as a Staff Engineer"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/xgouchet/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "422dabe0-25c9-4217-b08c-77d06630853e",
+    "firstName": "Yury",
+    "lastName": "Vlad",
+    "fullName": "Yury Vlad",
+    "bio": "I started Android development with Android 4.4 and Eclipse. Since then, I’ve worked on different kinds of Android projects. For the past six years, I’ve been at Bumble, working on various aspects of the Android development process.",
+    "tagLine": "Senior Android Engineer",
+    "profilePicture": "https://sessionize.com/image/18ef-400o400o1-NW9pu8zA6Y619vExZ27rre.jpg",
+    "sessions": [
+      {
+        "id": 999382,
+        "name": "Nasty Dependencies: Surviving and fixing bugs in 3rd-party libraries"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "b75c34c3-b096-474b-bc22-d42e469abccc",
+    "firstName": "Zeyu",
+    "lastName": "Zhang",
+    "fullName": "Zeyu Zhang",
+    "bio": "Zeyu is an Android software engineer at TikTok. He previously worked on the feeds team and currently works on the social team, focusing on TikTok story's business infrastructure. Since joining the social team, he has been a major driving force for adopting Jetpack Compose across TikTok's story business by conducting technical sharing sessions, and developing business infrastructure to support gradual migration to Compose. He's passionate about Jetpack Compose & Compose Multiplatform, KMP, and reliable AI for frontend coding.",
+    "tagLine": "Software Engineer @ TikTok Social",
+    "profilePicture": "https://sessionize.com/image/538f-400o400o1-WKmGCQnpo4rDZWsQy1otzP.jpg",
+    "sessions": [
+      {
+        "id": 1000894,
+        "name": "From ImageView to Compose: Architecting Image Loading the Compose Way"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "16094535-977b-4e1f-9a2b-1b81f82ac652",
+    "firstName": "Zheng",
+    "lastName": "Dai",
+    "fullName": "Zheng Dai",
+    "bio": "Engineering Manager at TikTok Social, leading both Android & iOS teams to build engaging and scalable social interaction features such as TikTok Story. Passionate about mobile architecture and performance optimization.",
+    "tagLine": "Engineering Manager @TikTok Social",
+    "profilePicture": "https://sessionize.com/image/d7a5-400o400o1-YGRyUFMrPokP6Jjvb2P7Qi.jpg",
+    "sessions": [
+      {
+        "id": 1000854,
+        "name": "From Debugging to Real-World Tuning: A Practical Guide to Compose Performance"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "40f372c7-cf37-43e8-b92b-b18d3cd79b08",
+    "firstName": "Zoe",
+    "lastName": "Farooq",
+    "fullName": "Zoe Farooq",
+    "bio": "Hi, I am Zoe. A musician by ❤️, working as a Senior Engineering Manager at DeliveryHero. Living in Berlin, 'trying' to learn German.",
+    "tagLine": "Senior Engineering Manager @ DeliveryHero",
+    "profilePicture": "https://sessionize.com/image/4b09-400o400o1-GRZnD1qmt6HS3VVeuxgcpQ.JPG",
+    "sessions": [
+      {
+        "id": 1050909,
+        "name": "The Art of Feature Delivery: Practical Tactics for Tech Leads and EMs"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/zoe-farooq-889222a4/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [],
+    "categories": []
+  }
+]

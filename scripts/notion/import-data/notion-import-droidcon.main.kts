@@ -39,14 +39,21 @@ import java.time.format.DateTimeFormatter
 main(*args)
 
 object Constants {
-	const val COLLECTION_PAGE = "d5a731c8da794c778ffa18814b6b857b"
+	// One of Study > Collections (https://www.notion.so/twisterrob/ab1141ded8dc4b00be7967f5336abec2)
+	const val COLLECTION_PAGE = "2943b94ced1a80adad4ad68b20ae7c6b"
 	const val EVENT_TIME_ZONE = "Europe/London"
+
+	// Study > Contents / Reading List / Bookmarks
 	const val TARGET_DATABASE = "d6d80a4765fe470dbae06fd5cd3d3f41"
+
+	// Study > Authors
 	const val AUTHORS_DATABASE = "aecb82387adf4d7fa6816b791b0a579c"
+
+	// Study > Topics
 	const val TOPICS_DATABASE = "a05a1b8d8eed43a1bc2e684b9fae50e0"
-	const val BIO_HEADING = "Bio at DroidCon 2024"
-	val SESSIONS_FILE = File("droidcon-2024-london/sessions.json")
-	val SPEAKERS_FILE = File("droidcon-2024-london/speakers.json")
+	const val BIO_HEADING = "Bio at DroidCon 2025"
+	val SESSIONS_FILE = File("droidcon-2025-london/sessions.json")
+	val SPEAKERS_FILE = File("droidcon-2025-london/speakers.json")
 }
 
 @Suppress("LongMethod")
@@ -90,7 +97,7 @@ fun main(vararg args: String) {
 				Constants.TARGET_DATABASE,
 				filter = PropertyFilter("Event", relation = RelationFilter(contains = collectionPage.id)),
 			)
-			.associateBy { it.title!! }
+			.associateBy { it.title ?: error("Missing title for ${it.id}") }
 		val typeOptions = client
 			.retrieveDatabase(Constants.TARGET_DATABASE)
 			.properties["Type"]!!.select!!.options!!
@@ -98,8 +105,28 @@ fun main(vararg args: String) {
 			println("Found existing session: ${title} (${page.id})")
 		}
 		sessions.filter { it.title !in existingSessions }.forEach { session ->
-			client.createPageFor(session, collectionPage, speakerPages, topicPages, typeOptions)
+			client.tryCreatePageFor(session, collectionPage, speakerPages, topicPages, typeOptions)
 		}
+	}
+}
+
+fun NotionClient.tryCreatePageFor(
+	session: Group.Session,
+	collectionPage: Page,
+	speakerPages: Map<String, Page>,
+	topicPages: Map<String, Page>,
+	typeOptions: List<DatabaseProperty.Select.Option>
+) {
+	try {
+		createPageFor(session, collectionPage, speakerPages, topicPages, typeOptions)
+	} catch(@Suppress("detekt.TooGenericExceptionCaught") ex: Throwable) {
+		throw IllegalStateException(
+			"Cannot create page for $session in ${collectionPage}" +
+					"\n${speakerPages.entries.joinToString { (k, v) -> "${k}=Page(${v.id})" }}" +
+					"\n${topicPages.entries.joinToString { (k, v) -> "${k}=Page(${v.id})" }}}" +
+					"\n${typeOptions}",
+			ex,
+		)
 	}
 }
 
@@ -133,7 +160,8 @@ fun NotionClient.createPageFor(
 				PageProperty.PageReference(topicPages.getValue(remapTopic(it.name)).id)
 			}),
 			"Type" to PageProperty(select = remapFormat(session.format).let { format ->
-				typeOptions.single { it.name == format }
+				typeOptions.singleOrNull { it.name == format }
+					?: error("Cannot find ${session.format} -> ${format}")
 			}),
 			"Abstract" to session.description?.let { description ->
 				PageProperty(richText = description.asRichText())
@@ -151,6 +179,7 @@ data class Group(
 		val room: String,
 		val startsAt: LocalDateTime?,
 		val endsAt: LocalDateTime?,
+		val isServiceSession: Boolean,
 		val speakers: List<Speaker>,
 		val categories: List<Category>,
 	) {
@@ -172,7 +201,16 @@ val Group.Session.duration: Duration?
 	get() = if (startsAt != null && endsAt != null) Duration.between(startsAt, endsAt) else null
 
 val Group.Session.format: String
-	get() = categories.single { it.name == "Session format" }.categoryItems.single().name
+	get() {
+		if (isServiceSession) {
+			return "Break"
+		}
+		val sessionFormat = categories.singleOrNull { it.name == "Session format" }
+			?: error("Cannot find Session format in ${categories}")
+		val format = sessionFormat.categoryItems.singleOrNull()
+			?: error("Not a single item found in ${sessionFormat.categoryItems}")
+		return format.name
+	}
 
 data class Speaker(
 	val fullName: String,
@@ -290,7 +328,23 @@ fun ensureTopics(client: NotionClient, wantedTopicNames: List<String>): Map<Stri
 }
 
 fun String.asRichText(): List<PageProperty.RichText> =
-	listOf(PageProperty.RichText(text = PageProperty.RichText.Text(content = this)))
+	chunkLines().map { PageProperty.RichText(text = PageProperty.RichText.Text(content = it)) }
+
+fun String.chunkLines(limit: Int = 2_000): List<String> = buildList {
+	require(limit > 0)
+	val chunk = StringBuilder()
+	lineSequence().map { it + "\n" }.forEach { line ->
+		require(line.length <= limit) { "Line exceeds $limit characters." }
+		if (chunk.length + line.length > limit) {
+			add(chunk.toString())
+			chunk.clear()
+		}
+		chunk.append(line)
+	}
+	if (chunk.isNotEmpty()) {
+		add(chunk.toString())
+	}
+}
 
 val Page.title: String?
 	get() {
@@ -350,13 +404,32 @@ fun remap(sessions: List<Group.Session>): List<Group.Session> =
 		)
 	}
 
+@Suppress("detekt.CyclomaticComplexMethod")
 fun remapTopic(name: String): String =
 	when (name) {
+		// 2024
 		"Coroutines" -> "Kotlin Coroutines"
 		"UI/UX" -> "UX Design"
 		"Modern Android Development" -> "Modern Android Development (MAD)"
 		"Foldables" -> "Form Factors - Foldables"
 		"Design" -> "UI Design"
+		// 2025
+		"Compose Multiplatform" -> "Jetpack Compose"
+		"KMP (Kotlin Multiplatform)" -> "Kotlin Multiplatform"
+		"Compose for Desktop/Web" -> "Jetpack Compose"
+		"Developer Productivity" -> "Productivity Engineering"
+		"AR/VR" -> "AR/VR/XR"
+		"XR" -> "AR/VR/XR"
+		"Career Growth & Mentorship" -> "Senior+"
+		"Motion & Animations" -> "Animation"
+		"On-device ML" -> "AI/ML"
+		"GenAI Integration" -> "AI/ML"
+		"App Performance Optimization" -> "Observability"
+		"Crash Reporting & Monitoring" -> "Observability"
+		"Dependency Injection (Dagger/Hilt/Koin)" -> "Dagger"
+		"Keynote" -> "Unknown"
+		"State Management" -> "MVVM"
+		"Dynamic Theming" -> "Design System"
 		else -> name
 	}
 
@@ -369,6 +442,7 @@ fun remapFormat(format: String): String =
 		"Roundtable Discussion" -> "Panel"
 		"Keynote" -> "Keynote"
 		"panel" -> "Panel"
+		"Break" -> "Break"
 		else -> error("Unknown format: ${format}")
 	}
 
