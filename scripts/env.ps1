@@ -53,8 +53,8 @@ $user = [ordered]@{
     GCLOUD_HOME = "%PROG_HOME%\tools\sdk\google-cloud-sdk"
     # set up a Gradle for global things
     #GRADLE7_HOME = "%PROG_HOME%\tools\build\gradle\gradle-7.6.4-all\69w292fwwbbevpookp42lrbux\gradle-7.6.4"
-    GRADLE8_HOME = "%PROG_HOME%\tools\build\gradle\gradle-8.14.3-bin\cv11ve7ro1n3o1j4so8xd9n66\gradle-8.14.3"
-    GRADLE9_HOME = "%PROG_HOME%\tools\build\gradle\gradle-9.2.1-bin\2t0n5ozlw9xmuyvbp7dnzaxug\gradle-9.2.1"
+    #GRADLE8_HOME = "%PROG_HOME%\tools\build\gradle\gradle-8.14.3-bin\cv11ve7ro1n3o1j4so8xd9n66\gradle-8.14.3"
+    GRADLE9_HOME = "%PROG_HOME%\tools\build\gradle\gradle-9.7.1-all\62v79ucs7za836kmh1huc3s8x\gradle-9.7.1"
     GRADLE_HOME = "%GRADLE9_HOME%"
     # Global Gradle arguments to be passed to `gradle`/`gradlew`
     #-PSNAPSHOT_REPOSITORY_URL=file://p:\projects\contrib\github-glide-m2 -PRELEASE_REPOSITORY_URL=file://p:\projects\contrib\github-glide-m2
@@ -103,16 +103,21 @@ $user = [ordered]@{
 
     KOTLIN_19_HOME = "%PROG_HOME%\tools\lang\kotlin-1.9.10"
     KOTLIN_20_HOME = "%PROG_HOME%\tools\lang\kotlin-2.0.0"
-    KOTLIN_HOME = "%KOTLIN_20_HOME%"
+    KOTLIN_22_HOME = "%PROG_HOME%\tools\lang\kotlin-2.2.21"
+    KOTLIN_23_HOME = "%PROG_HOME%\tools\lang\kotlin-2.3.10"
+    KOTLIN_24_HOME = "%PROG_HOME%\tools\lang\kotlin-2.4.0"
+    KOTLIN_HOME = "%KOTLIN_24_HOME%"
     KOTLIN_MAIN_KTS_COMPILED_SCRIPTS_CACHE_DIR = "%PROG_HOME_LARGE%\caches\kotlin\main.kts.compiled.cache"
     KONAN_DATA_DIR = "Z:\caches\kotlin\konan"
 
     RUBY2_HOME = "%PROG_HOME%\tools\lang\ruby-2.7.8-x64-mingw32"
     RUBY33_HOME = "%PROG_HOME%\tools\lang\ruby-3.3.1-1-x64"
+    RUBY40_HOME = "%PROG_HOME%\tools\lang\ruby-4.0.9-1-x64"
     RUBY3_HOME = "%RUBY33_HOME%"
-    RUBY_HOME = "%RUBY3_HOME%"
+    RUBY_HOME = "%RUBY40_HOME%"
     # likely Ruby 2.6.x default, use for previous versions
-    RUBYOPT = "-Eutf-8"
+    # Automatically enable RubyInstaller's MSYS2 DevKit so plain bundle install can compile native gems.
+    RUBYOPT = "-Eutf-8 -rdevkit"
 
     FONTFORGE_HOME = "%PROG_HOME%\tools\other\FontForge-mingw-w64-i686-333856-r2"
     WOFF2_HOME = "%PROG_HOME%\tools\misc\woff2-1.0.3-SNAPSHOT"
