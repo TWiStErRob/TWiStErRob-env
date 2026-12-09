@@ -327,23 +327,24 @@ fun ensureTopics(client: NotionClient, wantedTopicNames: List<String>): Map<Stri
 	return existingPages + newPages
 }
 
-fun String.asRichText(): List<PageProperty.RichText> = buildList {
-	val limit = 2_000
-	var chunk = ""
-	// Keep line endings separate so a line of exactly 2,000 characters still fits.
-	for (match in Regex("""[^\r\n]+|\r\n|[\r\n]""").findAll(this@asRichText)) {
-		val part = match.value
-		require(part.length <= limit) { "Line is ${part.length} characters; maximum is $limit." }
-		if (chunk.length + part.length > limit) {
-			add(chunk)
-			chunk = ""
+fun String.asRichText(): List<PageProperty.RichText> =
+	chunkLines().map { PageProperty.RichText(text = PageProperty.RichText.Text(content = it)) }
+
+fun String.chunkLines(limit: Int = 2_000): List<String> = buildList {
+	require(limit > 0)
+	val chunk = StringBuilder()
+	lineSequence().map { it + "\n" }.forEach { line ->
+		require(line.length <= limit) { "Line exceeds $limit characters." }
+		if (chunk.length + line.length > limit) {
+			add(chunk.toString())
+			chunk.clear()
 		}
-		chunk += part
+		chunk.append(line)
 	}
 	if (chunk.isNotEmpty()) {
-		add(chunk)
+		add(chunk.toString())
 	}
-}.map { PageProperty.RichText(text = PageProperty.RichText.Text(content = it)) }
+}
 
 val Page.title: String?
 	get() {
