@@ -404,6 +404,7 @@ fun remap(sessions: List<Group.Session>): List<Group.Session> =
 		)
 	}
 
+@Suppress("detekt.CyclomaticComplexMethod")
 fun remapTopic(name: String): String =
 	when (name) {
 		// 2024
