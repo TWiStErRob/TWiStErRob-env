@@ -119,7 +119,7 @@ fun NotionClient.tryCreatePageFor(
 ) {
 	try {
 		createPageFor(session, collectionPage, speakerPages, topicPages, typeOptions)
-	} catch(ex: Throwable) {
+	} catch(@Suppress("detekt.TooGenericExceptionCaught") ex: Throwable) {
 		throw IllegalStateException(
 			"Cannot create page for $session in ${collectionPage}" +
 					"\n${speakerPages.entries.joinToString { (k, v) -> "${k}=Page(${v.id})" }}" +
