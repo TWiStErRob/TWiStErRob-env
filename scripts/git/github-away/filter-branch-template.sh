@@ -5,7 +5,9 @@
 # Working directory (PWD): <repo>/.git-rewrite/t/
 # Docs: https://git-scm.com/docs/git-filter-branch
 
-if [ -z "${GIT_COMMIT}" ]; then echo "GIT_COMMIT is empty"; exit 1; fi
+set -euo pipefail
+
+if [ -z "${GIT_COMMIT:-}" ]; then echo "GIT_COMMIT is empty"; exit 1; fi
 
 # Self diagnostics
 out_dir=../../.git/filter-branch-diagnostics.~
