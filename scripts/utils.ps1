@@ -73,3 +73,30 @@ Function Remove-SymLink() {
     }
     Invoke-Expression "$command ""$resolvedLink"""
 }
+
+function Send-EnvironmentChangeNotification() {
+    if (-not ('EnvironmentChangeNotifier' -as [type])) {
+        Add-Type @'
+using System;
+using System.Runtime.InteropServices;
+
+public static class EnvironmentChangeNotifier {
+    [DllImport("user32.dll", CharSet = CharSet.Auto, SetLastError = true)]
+    public static extern IntPtr SendMessageTimeout(
+        IntPtr hWnd, uint message, IntPtr wParam, string lParam,
+        uint flags, uint timeout, out IntPtr result);
+}
+'@
+    }
+
+    $ignored = [IntPtr]::Zero
+    [void][EnvironmentChangeNotifier]::SendMessageTimeout(
+        [IntPtr]0xffff, # HWND_BROADCAST
+        0x001a,          # WM_SETTINGCHANGE
+        [IntPtr]::Zero,
+        'Environment',
+        0x0002,          # SMTO_ABORTIFHUNG
+        5000,
+        [ref]$ignored
+    )
+}

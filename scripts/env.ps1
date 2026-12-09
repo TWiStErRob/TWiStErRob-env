@@ -210,6 +210,9 @@ foreach ($v in $user.GetEnumerator()) {
         }
     }
     Set-Item "env:$($v.Name)" $value
-    [Environment]::SetEnvironmentVariable($v.Name, $value, "User") # or Machine
+    # [Environment]::SetEnvironmentVariable($v.Name, $value, "User") # or Machine
+    # Write persistence without notifying every running application each time.
+    Set-ItemProperty -LiteralPath 'HKCU:\Environment' -Name $v.Name -Value $value -Type String
 }
+Send-EnvironmentChangeNotification
 Write-Host "Done with Environment Variables."
