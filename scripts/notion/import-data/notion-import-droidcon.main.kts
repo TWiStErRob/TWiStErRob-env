@@ -328,17 +328,22 @@ fun ensureTopics(client: NotionClient, wantedTopicNames: List<String>): Map<Stri
 }
 
 fun String.asRichText(): List<PageProperty.RichText> = buildList {
-	var start = 0
-	while (start < length) {
-		var end = minOf(start + 2_000, length)
-		// Keep UTF-16 surrogate pairs together at chunk boundaries.
-		if (end < length && this@asRichText[end - 1].isHighSurrogate() && this@asRichText[end].isLowSurrogate()) {
-			end--
+	val limit = 2_000
+	var chunk = ""
+	// Keep line endings separate so a line of exactly 2,000 characters still fits.
+	for (match in Regex("""[^\r\n]+|\r\n|[\r\n]""").findAll(this@asRichText)) {
+		val part = match.value
+		require(part.length <= limit) { "Line is ${part.length} characters; maximum is $limit." }
+		if (chunk.length + part.length > limit) {
+			add(chunk)
+			chunk = ""
 		}
-		add(PageProperty.RichText(text = PageProperty.RichText.Text(content = substring(start, end))))
-		start = end
+		chunk += part
 	}
-}
+	if (chunk.isNotEmpty()) {
+		add(chunk)
+	}
+}.map { PageProperty.RichText(text = PageProperty.RichText.Text(content = it)) }
 
 val Page.title: String?
 	get() {
