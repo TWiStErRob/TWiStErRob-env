@@ -74,7 +74,7 @@ Function Remove-SymLink() {
     Invoke-Expression "$command ""$resolvedLink"""
 }
 
-function Notify-EnvironmentChange() {
+function Send-EnvironmentChangeNotification() {
     if (-not ('EnvironmentChangeNotifier' -as [type])) {
         Add-Type @'
 using System;
