@@ -11,10 +11,9 @@ env:
   # -Xallow-any-scripts-in-source-roots: https://youtrack.jetbrains.com/issue/KT-62575
   # -Werror: be strict.
   # -progressive: use latest features.
-  # Inline this command in run steps so Bash evaluates the classpath lookup.
-  KOTLINC: >-
+  KOTLINC: >
     kotlinc
-    -cp "$(dirname "$(readlink -f "$(command -v kotlinc)")")/../lib/kotlin-main-kts.jar"
+    -cp /usr/share/kotlinc/lib/kotlin-main-kts.jar
     -Xallow-any-scripts-in-source-roots
     -Werror
     -progressive
@@ -44,7 +43,7 @@ jobs:
       - name: "Compile .main.kts."
         working-directory: scripts/git/merged-branches
         shell: bash
-        run: ${{ env.KOTLINC }} find-merged-branches.main.kts
+        run: $KOTLINC find-merged-branches.main.kts
 
 
   github-draft-issues:
@@ -61,7 +60,7 @@ jobs:
       - name: "Compile .main.kts."
         working-directory: scripts/github/project-manage-draft-issues
         shell: bash
-        run: ${{ env.KOTLINC }} manage-draft-issues.main.kts
+        run: $KOTLINC manage-draft-issues.main.kts
 
 
   github-repository-convention:
@@ -78,7 +77,7 @@ jobs:
       - name: "Compile .main.kts."
         working-directory: scripts/github/repository-convention
         shell: bash
-        run: ${{ env.KOTLINC }} validate.main.kts
+        run: $KOTLINC validate.main.kts
 
 
   github-user-contribs:
@@ -95,12 +94,12 @@ jobs:
       - name: "Compile .main.kts."
         working-directory: scripts/github/user-contribs
         shell: bash
-        run: ${{ env.KOTLINC }} get.main.kts
+        run: $KOTLINC get.main.kts
 
       - name: "Compile .main.kts."
         working-directory: scripts/github/user-contribs
         shell: bash
-        run: ${{ env.KOTLINC }} summarize.main.kts
+        run: $KOTLINC summarize.main.kts
 
 
   google-play-reviews:
@@ -117,7 +116,7 @@ jobs:
       - name: "Compile .main.kts."
         working-directory: scripts/google/gmail-play-reviews
         shell: bash
-        run: ${{ env.KOTLINC }} reviews.main.kts
+        run: $KOTLINC reviews.main.kts
 
 
   notion-import-data:
@@ -134,22 +133,22 @@ jobs:
       - name: "Compile .main.kts."
         working-directory: scripts/notion/import-data
         shell: bash
-        run: ${{ env.KOTLINC }} notion-import-csv.main.kts
+        run: $KOTLINC notion-import-csv.main.kts
 
       - name: "Compile .main.kts."
         working-directory: scripts/notion/import-data
         shell: bash
-        run: ${{ env.KOTLINC }} notion-import-dev-summit.main.kts
+        run: $KOTLINC notion-import-dev-summit.main.kts
 
       - name: "Compile .main.kts."
         working-directory: scripts/notion/import-data
         shell: bash
-        run: ${{ env.KOTLINC }} notion-import-droidcon.main.kts
+        run: $KOTLINC notion-import-droidcon.main.kts
 
       - name: "Compile .main.kts."
         working-directory: scripts/notion/import-data
         shell: bash
-        run: ${{ env.KOTLINC }} siliconmilkroundabout/companies-attending.main.kts
+        run: $KOTLINC siliconmilkroundabout/companies-attending.main.kts
 
 
   notion-filter-content:
@@ -166,7 +165,7 @@ jobs:
       - name: "Compile .main.kts."
         working-directory: scripts/notion/database-filter-page-content
         shell: bash
-        run: ${{ env.KOTLINC }} filter-content.main.kts
+        run: $KOTLINC filter-content.main.kts
 
 
   notion-move-to-property:
@@ -183,7 +182,7 @@ jobs:
       - name: "Compile .main.kts."
         working-directory: scripts/notion/page-section-move-to-property
         shell: bash
-        run: ${{ env.KOTLINC }} notion-move-to-property.main.kts
+        run: $KOTLINC notion-move-to-property.main.kts
 
 
   lastpass2google:
@@ -200,7 +199,7 @@ jobs:
       - name: "Compile .main.kts."
         working-directory: scripts/special/lastpass2google-migration
         shell: bash
-        run: ${{ env.KOTLINC }} pass.main.kts
+        run: $KOTLINC pass.main.kts
 
 
   gyg-export:
@@ -217,7 +216,7 @@ jobs:
       - name: "Compile .main.kts."
         working-directory: scripts/special/gyg-export
         shell: bash
-        run: ${{ env.KOTLINC }} gyg-download.main.kts
+        run: $KOTLINC gyg-download.main.kts
 
 
   espresso-exception-decoder:
