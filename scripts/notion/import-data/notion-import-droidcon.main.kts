@@ -327,8 +327,18 @@ fun ensureTopics(client: NotionClient, wantedTopicNames: List<String>): Map<Stri
 	return existingPages + newPages
 }
 
-fun String.asRichText(): List<PageProperty.RichText> =
-	listOf(PageProperty.RichText(text = PageProperty.RichText.Text(content = this)))
+fun String.asRichText(): List<PageProperty.RichText> = buildList {
+	var start = 0
+	while (start < length) {
+		var end = minOf(start + 2_000, length)
+		// Keep UTF-16 surrogate pairs together at chunk boundaries.
+		if (end < length && this@asRichText[end - 1].isHighSurrogate() && this@asRichText[end].isLowSurrogate()) {
+			end--
+		}
+		add(PageProperty.RichText(text = PageProperty.RichText.Text(content = substring(start, end))))
+		start = end
+	}
+}
 
 val Page.title: String?
 	get() {
