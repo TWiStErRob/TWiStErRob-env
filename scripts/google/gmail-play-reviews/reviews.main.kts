@@ -3,7 +3,7 @@
 
 @file:Repository("https://repo1.maven.org/maven2/")
 @file:DependsOn("com.google.api-client:google-api-client:2.9.3")
-@file:DependsOn("com.google.oauth-client:google-oauth-client-jetty:1.39.0")
+@file:DependsOn("com.google.oauth-client:google-oauth-client-jetty:1.40.0")
 @file:DependsOn("com.google.apis:google-api-services-gmail:v1-rev20261201-2.9.3")
 
 import com.google.api.client.auth.oauth2.Credential
