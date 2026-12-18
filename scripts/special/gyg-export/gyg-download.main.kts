@@ -1,7 +1,7 @@
 #!/usr/bin/env kotlin
-@file:DependsOn("com.fasterxml.jackson.core:jackson-databind:2.23.0")
-@file:DependsOn("com.fasterxml.jackson.module:jackson-module-kotlin:2.23.0")
-@file:DependsOn("com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.23.0")
+@file:DependsOn("com.fasterxml.jackson.core:jackson-databind:2.23.1")
+@file:DependsOn("com.fasterxml.jackson.module:jackson-module-kotlin:2.23.1")
+@file:DependsOn("com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.23.1")
 @file:DependsOn("com.github.ajalt.clikt:clikt-jvm:5.2.1")
 @file:DependsOn("io.ktor:ktor-client-core-jvm:3.6.3")
 @file:DependsOn("io.ktor:ktor-client-cio-jvm:3.6.3")
